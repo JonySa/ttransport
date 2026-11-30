@@ -545,142 +545,134 @@ async function handleContact(e: FormEvent<HTMLFormElement>) {
 
  
 
+
 return (
   <main className="min-h-screen text-black">
 
-   
+    <header className="sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-green-500/30 shadow-lg">
 
-<header className="sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-green-500/30 shadow-lg">
+      <div className="relative w-full px-4 sm:px-6">
 
-  <div className="relative w-full px-4 sm:px-6">
+        <div className="h-[68px] flex items-center justify-between gap-3">
 
-    <div className="h-[68px] flex flex-row-reverse items-center justify-between gap-3">
+          {/* LOGO ÎN STÂNGA */}
+          <a
+            href="#home"
+            className="text-xl sm:text-2xl md:text-3xl font-bold text-white font-serif whitespace-nowrap"
+          >
+            TTOM <span className="text-green-500">INNSBRUCK</span>
+          </a>
 
-      {/* LOGO ÎN DREAPTA */}
-      <a
-        href="#home"
-        className="text-xl sm:text-2xl md:text-3xl font-bold text-white font-serif whitespace-nowrap"
-      >
-        TTOM <span className="text-green-500">INNSBRUCK</span>
-      </a>
+          {/* BUTOANE ÎN DREAPTA */}
+          <div className="flex items-center gap-4">
 
-      {/* BUTOANE ÎN STÂNGA */}
-      <div className="flex items-center gap-4">
+            <button
+              onClick={() => setCurrentLang('ro')}
+              aria-pressed={currentLang === 'ro'}
+              className={`px-2.5 py-1 rounded-full text-xs font-bold ${
+                currentLang === 'ro'
+                  ? 'bg-green-500 text-black'
+                  : 'border border-green-500 text-white'
+              }`}
+            >
+              RO
+            </button>
 
-        <button
-          onClick={() => setCurrentLang('ro')}
-          aria-pressed={currentLang === 'ro'}
-          className={`px-2.5 py-1 rounded-full text-xs font-bold ${
-            currentLang === 'ro'
-              ? 'bg-green-500 text-black'
-              : 'border border-green-500 text-white'
-          }`}
-        >
-          RO
-        </button>
+            <button
+              onClick={() => setCurrentLang('de')}
+              aria-pressed={currentLang === 'de'}
+              className={`px-2.5 py-1 rounded-full text-xs font-bold ${
+                currentLang === 'de'
+                  ? 'bg-green-500 text-black'
+                  : 'border border-green-500 text-white'
+              }`}
+            >
+              DE
+            </button>
 
-        <button
-          onClick={() => setCurrentLang('de')}
-          aria-pressed={currentLang === 'de'}
-          className={`px-2.5 py-1 rounded-full text-xs font-bold ${
-            currentLang === 'de'
-              ? 'bg-green-500 text-black'
-              : 'border border-green-500 text-white'
-          }`}
-        >
-          DE
-        </button>
+            <button
+              onClick={() => setMenuOpen(!menuOpen)}
+              aria-label="Menü öffnen"
+              aria-expanded={menuOpen}
+              className="text-green-400 text-3xl px-2"
+            >
+              {menuOpen ? '×' : '☰'}
+            </button>
 
-        <button
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Menü öffnen"
-          aria-expanded={menuOpen}
-          className="text-green-400 text-3xl px-2"
-        >
-          {menuOpen ? '×' : '☰'}
-        </button>
+          </div>
+        </div>
+
+        {/* MENIU SUB BUTOANELE DIN DREAPTA */}
+        {menuOpen && (
+          <div className="absolute right-4 sm:right-6 top-full z-[100] w-52 bg-[#080d09]/95 backdrop-blur-xl rounded-xl shadow-2xl max-h-[70vh] overflow-y-auto">
+            <nav className="flex flex-col p-2 gap-2 text-white text-sm font-semibold">
+              {[
+                [t.nav.home, '#home'],
+                [t.nav.services, '#services'],
+                [t.nav.about, '#about'],
+                [t.nav.gallery, '#gallery'],
+                [t.nav.contact, '#contact'],
+              ].map(([label, href]) => (
+                <a
+                  key={href}
+                  href={href}
+                  onClick={() => setMenuOpen(false)}
+                  className="px-3 py-2 rounded-lg hover:bg-green-900/40 hover:text-green-400 transition"
+                >
+                  {label}
+                </a>
+              ))}
+            </nav>
+          </div>
+        )}
 
       </div>
-    </div>
+    </header>
 
-    {/* MENIU SUB BUTOANE, ÎN AFARA BAREI */}
-    
-{menuOpen && (
-  <div className="absolute left-4 sm:left-6 top-full z-[100] w-52 bg-[#080d09]/95 backdrop-blur-xl rounded-xl shadow-2xl max-h-[70vh] overflow-y-auto">
-    <nav className="flex flex-col p-2 gap-2 text-white text-sm font-semibold">
-      {[
-        [t.nav.home, '#home'],
-        [t.nav.services, '#services'],
-        [t.nav.about, '#about'],
-        [t.nav.gallery, '#gallery'],
-        [t.nav.contact, '#contact'],
-      ].map(([label, href]) => (
-        <a
-          key={href}
-          href={href}
-          onClick={() => setMenuOpen(false)}
-          className="px-3 py-2 rounded-lg hover:bg-green-900/40 hover:text-green-400 transition "
-        >
-          {label}
-        </a>
-      ))}
-    </nav>
-  </div>
-)}
+    {/* POZA PRINCIPALĂ */}
+    <section id="home" className="bg-black text-white overflow-hidden">
 
-  
+      <div className="w-full max-w-7xl mx-auto">
 
-  </div>
-  
-</header>
+        <img
+          src="/TTOM Innsbruck Moving Transport Logo (1).png"
+          alt="TTOM Innsbruck – Umzüge und Transporte"
+          className="block w-full h-auto"
+        />
 
-
-
-
-
-
-<section id="home" className="bg-black text-white overflow-hidden">
-
-  <div className="relative w-full max-w-7xl mx-auto">
-
-    <img
-      src="/TTOM Innsbruck Moving Transport Logo (1).png"
-      alt="TTOM Innsbruck – Umzüge und Transporte"
-      className="block w-full h-auto"
-    />
-
-    <div className="relative z-10 -mt-24 sm:-mt-32 md:-mt-40 px-4 pb-8 text-center">
-
-      <p
-        className="text-xs sm:text-base md:text-lg font-bold leading-snug mb-3 max-w-5xl mx-auto"
-        style={{
-          color: "white",
-          textShadow: "0 2px 5px black, 0 0 10px black",
-          fontFamily: "'Poppins', sans-serif",
-        }}
-      >
-        {t.hero.subtitle}
-      </p>
-
-      <div className="flex flex-row justify-center items-center gap-2 sm:gap-4">
-        <a
-          href="tel:+436605056709"
-          className="bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
-        >
-          ☎ {t.hero.call}
-        </a>
-
-        <a
-          href="#services"
-          className="bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
-        >
-          ➜ {t.hero.services}
-        </a>
       </div>
 
-    </div>
-  </div>
-</section>
+      {/* TEXTUL ȘI BUTOANELE SUB POZĂ */}
+      <div className="px-6 py-8 sm:py-10 text-center">
+
+        <p
+          className="text-sm sm:text-base md:text-lg font-bold leading-snug mb-6 max-w-6xl mx-auto"
+          style={{
+            color: "white",
+            fontFamily: "'Poppins', sans-serif",
+          }}
+        >
+          {t.hero.subtitle}
+        </p>
+
+        <div className="flex flex-row justify-center items-center gap-2 sm:gap-4">
+          <a
+            href="tel:+436605056709"
+            className="bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
+          >
+            ☎ {t.hero.call}
+          </a>
+
+          <a
+            href="#services"
+            className="bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
+          >
+            ➜ {t.hero.services}
+          </a>
+        </div>
+
+      </div>
+    </section>
 
 
      
