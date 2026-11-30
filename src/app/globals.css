@@ -44,7 +44,7 @@ body {
   body {
     min-height: 100vh;
     background-image: url('/poza00.jpg');
-    background-size: cover;
+    background-size: 100% auto;
     background-position: center top;
     background-repeat: no-repeat;
     background-attachment: scroll;
