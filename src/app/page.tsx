@@ -643,7 +643,7 @@ return (
       </div>
 
       {/* TEXTUL ȘI BUTOANELE SUB POZĂ */}
-      <div className="px-6 py-8 sm:py-10 text-center">
+      <div className="px-4 py-8 sm:py-10 text-center">
 
         <p
           className="text-sm sm:text-base md:text-lg font-bold leading-snug mb-6 max-w-6xl mx-auto"
@@ -1255,7 +1255,7 @@ return (
       </p>
 
       <p className="font-medium">
-        Made with ❤️ by <span className="text-white font-bold">Ramona</span>
+        Made with ❤️ by <span className="text-gold font-bold">Monarch Digital</span>
       </p>
 
     </div>
