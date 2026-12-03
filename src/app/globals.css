@@ -30,24 +30,35 @@ body {
 
 body {
   min-height: 100vh;
-  background-image: url('/poza00.jpg');
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
   background-color: #000;
   color: var(--foreground);
   font-family: var(--font-sans);
 }
 
+/* FUNDAL TTOM - DESKTOP */
+.ttom-page-background {
+  min-height: 100vh;
+  background-image: url('/poza00.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+ 
+}
+
 @media (max-width: 768px) {
-  body {
-    min-height: 100vh;
-    background-image: url('/poza00.jpg');
-    background-size: 100% auto;
-    background-position: center top;
+  .ttom-page-background {
+    background-image: none;
+    background-color: #000;
+  }
+
+  #about,
+  #services,
+  #why-us {
+    background-image: url('/mobil-pattern.png');
+    background-size: 100% ;
+    background-position: center center;
     background-repeat: no-repeat;
-    background-attachment: scroll;
   }
 }
 
@@ -113,4 +124,18 @@ body {
   100% {
     background-position: -100% 0;
   }
+}
+
+@keyframes why-us-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-why-us-marquee {
+  animation: why-us-marquee 28s linear infinite;
 }

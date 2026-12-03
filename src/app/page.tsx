@@ -416,10 +416,11 @@ function WhyUsCard({
     <article
       ref={cardRef}
       style={{
-        opacity: visible ? 1 : 0,
-        transform: visible ? 'translateX(0)' : 'translateX(-100px)',
-        transition: 'opacity 800ms ease, transform 800ms ease',
-        transitionDelay: `${index * 250}ms`,
+        
+  opacity: 1,
+  transform: 'translateX(0)',
+  transition: 'none',
+
       }}
       className="bg-black/50 backdrop-blur-md border border-green-500/30 rounded-2xl p-7 text-center shadow-xl hover:border-green-400 hover:-translate-y-1 transition-colors duration-300"
     >
@@ -629,50 +630,53 @@ return (
       </div>
     </header>
 
-    {/* POZA PRINCIPALĂ */}
-    <section id="home" className="bg-black text-white overflow-hidden">
+    <div className="ttom-page-background">
 
-      <div className="w-full max-w-7xl mx-auto">
+   
+{/* POZA PRINCIPALĂ */}
+<section id="home" className="text-white overflow-hidden">
 
-        <img
-          src="/TTOM Innsbruck Moving Transport Logo (1).png"
-          alt="TTOM Innsbruck – Umzüge und Transporte"
-          className="block w-full h-auto"
-        />
+  <div className="relative w-full max-w-7xl mx-auto">
 
-      </div>
+    <img
+      src="/TTOM Innsbruck Moving Transport Logo (1).png"
+      alt="TTOM Innsbruck – Umzüge und Transporte"
+      className="block w-full h-auto"
+    />
 
-      {/* TEXTUL ȘI BUTOANELE SUB POZĂ */}
-      <div className="px-4 py-8 sm:py-10 text-center">
+    {/* TEXT ȘI BUTOANE PESTE POZĂ */}
+    <div className="absolute bottom-0 left-0 w-full px-3 pb-3 sm:px-6 sm:pb-6 pt-16 text-center bg-gradient-to-t from-black/95 via-black/70 to-transparent">
 
-        <p
-          className="text-sm sm:text-base md:text-lg font-bold leading-snug mb-6 max-w-6xl mx-auto"
-          style={{
-            color: "white",
-            fontFamily: "'Poppins', sans-serif",
-          }}
+      <p
+        className="relative text-[11px] sm:text-base md:text-lg font-bold leading-relaxed mb-0 sm:mb-5 max-w-6xl mx-auto"
+        style={{
+          color: "white",
+          fontFamily: "'Poppins', sans-serif",
+        }}
+      >
+        {t.hero.subtitle}
+      </p>
+
+      <div className="relative flex flex-wrap justify-center items-center gap-3 mt-4 sm:mt-0">
+        <a
+          href="tel:+436605056709"
+          className="bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
         >
-          {t.hero.subtitle}
-        </p>
+          ☎ {t.hero.call}
+        </a>
 
-        <div className="flex flex-row justify-center items-center gap-2 sm:gap-4">
-          <a
-            href="tel:+436605056709"
-            className="bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
-          >
-            ☎ {t.hero.call}
-          </a>
-
-          <a
-            href="#services"
-            className="bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
-          >
-            ➜ {t.hero.services}
-          </a>
-        </div>
-
+        <a
+          href="#services"
+          className="bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
+        >
+          ➜ {t.hero.services}
+        </a>
       </div>
-    </section>
+
+    </div>
+  </div>
+
+</section>
 
 
      
@@ -693,10 +697,10 @@ return (
 </section>
 
 
-<section id="services" className="py-20 px-6">
+<section id="services" className="py-8 sm:py-20 px-6">
   <div className="max-w-7xl mx-auto">
 
-    <div className="flex flex-col items-center mb-12">
+    <div className="flex flex-col items-center mb-6 sm:mb-12">
   <div className="inline-block">
     <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-center text-white">
       {t.services.title}
@@ -754,7 +758,7 @@ return (
               <img
                 src={card.image}
                 alt={card.alt}
-                className="w-full h-[250px] object-cover group-hover:scale-105 transition-transform duration-700"
+                className="w-full h-[130px] sm:h-[250px] object-cover group-hover:scale-105 transition-transform duration-700"
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
@@ -787,44 +791,68 @@ return (
   </div>
 </section>
 
-<section id="why-us" className="py-16 px-6">
+<section id="why-us" className="py-8 sm:py-16 px-4 sm:px-6">
   <div className="max-w-7xl mx-auto">
 
-    <div className="flex flex-col items-center mb-12">
-  <div className="inline-block">
-    <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-center text-white">
-      {t.services.why}
-    </h2>
+    {/* CARUSEL AUTOMAT - MOBIL */}
+<div className="sm:hidden overflow-hidden">
+  <div className="flex w-max animate-why-us-marquee">
 
-    <div className="green-animated-line mt-4" />
+    {[0, 1].map((group) => (
+      <div
+        key={group}
+        className="flex flex-shrink-0 gap-4 pr-4"
+      >
+        {[
+          { icon: '€', index: 0 },
+          { icon: '✓', index: 1 },
+          { icon: '↗', index: 2 },
+          { icon: '◷', index: 3 },
+          { icon: '♡', index: 4 },
+        ].map((item) => (
+          <div
+            key={`${group}-${item.index}`}
+            className="flex-shrink-0 w-[85vw] max-w-[340px]"
+          >
+            <WhyUsCard
+              icon={item.icon}
+              title={t.services.whyItems[item.index]}
+              description={t.services.whyDescriptions[item.index]}
+              index={item.index}
+            />
+          </div>
+        ))}
+      </div>
+    ))}
+
   </div>
 </div>
 
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+{/* GRILĂ - DESKTOP */}
+<div className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  {[
+    { icon: '€', index: 0 },
+    { icon: '✓', index: 1 },
+    { icon: '↗', index: 2 },
+    { icon: '◷', index: 3 },
+    { icon: '♡', index: 4 },
+  ].map((item) => (
+    <WhyUsCard
+      key={item.index}
+      icon={item.icon}
+      title={t.services.whyItems[item.index]}
+      description={t.services.whyDescriptions[item.index]}
+      index={item.index}
+    />
+  ))}
 
-      
-{[
-  { icon: '€', index: 0 },
-  { icon: '✓', index: 1 },
-  { icon: '↗', index: 2 },
-  { icon: '◷', index: 3 },
-  { icon: '♡', index: 4 },
-].map((item) => (
-  <WhyUsCard
-    key={item.index}
-    icon={item.icon}
-    title={t.services.whyItems[item.index]}
-    description={t.services.whyDescriptions[item.index]}
-    index={item.index}
-  />
-))}
+  
 
-
-    </div>
+</div>
   </div>
 </section>
       
-
+    </div>
      
 
 
