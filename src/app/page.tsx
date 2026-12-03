@@ -554,18 +554,18 @@ return (
 
       <div className="relative w-full px-4 sm:px-6">
 
-        <div className="h-[68px] flex items-center justify-between gap-3">
+        <div className="h-[56px] flex items-center justify-between gap-3">
 
           {/* LOGO ÎN STÂNGA */}
           <a
             href="#home"
-            className="text-xl sm:text-2xl md:text-3xl font-bold text-white font-serif whitespace-nowrap"
+            className="text-base sm:text-2xl md:text-3xl font-bold text-white font-serif whitespace-nowrap"
           >
             TTOM <span className="text-green-500">INNSBRUCK</span>
           </a>
 
           {/* BUTOANE ÎN DREAPTA */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2">
 
             <button
               onClick={() => setCurrentLang('ro')}
@@ -634,7 +634,7 @@ return (
 
    
 {/* POZA PRINCIPALĂ */}
-<section id="home" className="text-white overflow-hidden">
+<section id="home" className="text-white overflow-visible">
 
   <div className="relative w-full max-w-7xl mx-auto">
 
@@ -644,11 +644,11 @@ return (
       className="block w-full h-auto"
     />
 
-    {/* TEXT ȘI BUTOANE PESTE POZĂ */}
-    <div className="absolute bottom-0 left-0 w-full px-3 pb-3 sm:px-6 sm:pb-6 pt-16 text-center bg-gradient-to-t from-black/95 via-black/70 to-transparent">
+        {/* TEXT ȘI BUTOANE PESTE POZĂ */}
+    <div className="absolute bottom-[-85px] sm:bottom-[-35px] left-0 w-full px-3 pb-3 sm:px-6 sm:pb-6 pt-16 text-center bg-gradient-to-t from-black/95 via-black/70 to-transparent">
 
       <p
-        className="relative text-[11px] sm:text-base md:text-lg font-bold leading-relaxed mb-0 sm:mb-5 max-w-6xl mx-auto"
+        className="text-[11px] sm:text-base md:text-lg font-bold leading-relaxed mb-3 sm:mb-5 max-w-6xl mx-auto"
         style={{
           color: "white",
           fontFamily: "'Poppins', sans-serif",
@@ -657,7 +657,7 @@ return (
         {t.hero.subtitle}
       </p>
 
-      <div className="relative flex flex-wrap justify-center items-center gap-3 mt-4 sm:mt-0">
+      <div className="flex flex-row flex-wrap justify-center items-center gap-2 sm:gap-4">
         <a
           href="tel:+436605056709"
           className="bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
@@ -680,33 +680,40 @@ return (
 
 
      
-<section id="about" className="max-w-6xl mx-auto py-10 px-4">
+<section id="about" className="max-w-6xl mx-auto pt-32 pb-10 px-4 sm:py-10">
 <div className="flex flex-col items-center mb-12">
   <div className="inline-block">
-    <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-center text-white">
+    <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-center text-white">
       {t.about.title}
     </h2>
 
-    <div className="green-animated-line mt-4" />
+    
   </div>
 </div>
 
-  <p className="text-lg sm:text-xl md:text-2xl font-semibold leading-relaxed text-center text-white">
+  <p className="text-sm sm:text-xl md:text-2xl font-semibold leading-relaxed text-center text-white">
     {t.about.text}
   </p>
 </section>
+{/* SEPARATOR PREMIUM */}
+<div className="flex items-center justify-center gap-5 max-w-md mx-auto py-8 px-6">
+  <div className="h-px flex-1 bg-gradient-to-r from-transparent to-green-500/60" />
 
+  <div className="w-3 h-3 rotate-45 border border-green-400 shadow-[0_0_10px_rgba(74,222,128,0.6)]" />
+
+  <div className="h-px flex-1 bg-gradient-to-l from-transparent to-green-500/60" />
+</div>
 
 <section id="services" className="py-8 sm:py-20 px-6">
   <div className="max-w-7xl mx-auto">
 
     <div className="flex flex-col items-center mb-6 sm:mb-12">
   <div className="inline-block">
-    <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-center text-white">
+    <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-center text-white">
       {t.services.title}
     </h2>
 
-    <div className="green-animated-line mt-4" />
+    
   </div>
 </div>
 
@@ -790,10 +797,26 @@ return (
 
   </div>
 </section>
+{/* SEPARATOR PREMIUM */}
+<div className="flex items-center justify-center gap-3 max-w-xs mx-auto py-5 px-6">
+  <div className="h-px flex-1 bg-gradient-to-r from-transparent to-green-500/60" />
 
+  <div className="w-2 h-2 rotate-45 border border-green-400 shadow-[0_0_8px_rgba(74,222,128,0.5)]" />
+
+  <div className="h-px flex-1 bg-gradient-to-l from-transparent to-green-500/60" />
+</div>
 <section id="why-us" className="py-8 sm:py-16 px-4 sm:px-6">
   <div className="max-w-7xl mx-auto">
+    {/* TITLU SECȚIUNE */}
+    <div className="flex flex-col items-center mb-8 sm:mb-12">
+      <div className="inline-block">
+        <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-center text-white">
+          {t.services.why}
+        </h2>
 
+        
+      </div>
+    </div>
     {/* CARUSEL AUTOMAT - MOBIL */}
 <div className="sm:hidden overflow-hidden">
   <div className="flex w-max animate-why-us-marquee">

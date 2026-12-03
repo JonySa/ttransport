@@ -43,25 +43,26 @@ body {
   background-position: center top;
   background-repeat: no-repeat;
   background-attachment: fixed;
- 
 }
 
+/* FUNDAL TTOM - MOBIL */
 @media (max-width: 768px) {
   .ttom-page-background {
-    background-image: none;
+    background-image: url('/mobil-pattern.png');
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: repeat-y;
+    background-attachment: scroll;
     background-color: #000;
   }
 
   #about,
   #services,
   #why-us {
-    background-image: url('/mobil-pattern.png');
-    background-size: 100% ;
-    background-position: center center;
-    background-repeat: no-repeat;
+    background-image: none;
+    background-color: transparent;
   }
 }
-
 
 
 .higlite {
