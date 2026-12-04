@@ -3,6 +3,7 @@
 
 import { useEffect, useState, useRef } from 'react';
 import type { FormEvent } from 'react';
+import ConsentGate from "./components/ConsentGate";
 
 function HeroldReviews() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -568,7 +569,12 @@ return (
           <div className="flex items-center gap-2">
 
             <button
-              onClick={() => setCurrentLang('ro')}
+              onClick={() => {
+  setCurrentLang('ro');
+  window.dispatchEvent(
+    new CustomEvent('ttom-language-change', { detail: 'ro' })
+  );
+}}
               aria-pressed={currentLang === 'ro'}
               className={`px-2.5 py-1 rounded-full text-xs font-bold ${
                 currentLang === 'ro'
@@ -580,7 +586,12 @@ return (
             </button>
 
             <button
-              onClick={() => setCurrentLang('de')}
+              onClick={() => {
+  setCurrentLang('de');
+  window.dispatchEvent(
+    new CustomEvent('ttom-language-change', { detail: 'de' })
+  );
+}}
               aria-pressed={currentLang === 'de'}
               className={`px-2.5 py-1 rounded-full text-xs font-bold ${
                 currentLang === 'de'
@@ -906,16 +917,11 @@ return (
       {/* GOOGLE CARD */}
       <div className="bg-gray-800/80 border border-gray-700 rounded-3xl shadow-2xl p-5 sm:p-7 text-center">
 
-        <div className="flex items-center justify-center gap-3 mb-5">
-          <span className="text-3xl font-bold">
-            <span className="text-[#4285F4]">G</span>
-            <span className="text-[#EA4335]">o</span>
-            <span className="text-[#FBBC05]">o</span>
-            <span className="text-[#4285F4]">g</span>
-            <span className="text-[#34A853]">l</span>
-            <span className="text-[#EA4335]">e</span>
-          </span>
-        </div>
+        <div className="flex items-center justify-center mb-5">
+  <span className="text-3xl font-bold tracking-tight text-white">
+    Google
+  </span>
+</div>
 
         <div className="text-5xl sm:text-6xl font-extrabold text-white mb-3">
           5,0
@@ -928,10 +934,14 @@ return (
 
         <p className="text-gray-300 text-base sm:text-lg mb-8">
           {currentLang === 'de'
-            ? '7 Rezensionen auf Google'
-            : '7 recenzii pe Google'}
+            ? '4 Rezensionen auf Google'
+            : '4 recenzii pe Google'}
         </p>
-
+<p className="text-gray-500 text-xs mb-8">
+  {currentLang === 'de'
+    ? 'Stand: 4. Dezember 2026'
+    : 'Actualizat la 4 decembrie 2026'}
+</p>
         <a
           href="https://www.google.com/maps/place/TTOM+Innsbruck+%7C+Umzugsunternehmen+%26+Transporte/@47.2686631,11.4111764,17z/data=!4m8!3m7!1s0x479d69005da55cf1:0x286aec45be586d7e!8m2!3d47.2686595!4d11.4137567!9m1!1b1!16s%2Fg%2F11_1qcqpbp?entry=ttu"
           target="_blank"
@@ -960,7 +970,30 @@ return (
         </p>
 
         <div className="min-h-[90px] flex items-center justify-center overflow-hidden">
-          <HeroldReviews />
+         <ConsentGate
+  category="herold"
+  fallback={
+    <div className="flex flex-col items-center gap-3">
+      <p className="text-gray-400 text-sm">
+        {currentLang === 'de'
+          ? 'Herold-Bewertungen werden erst nach Ihrer Zustimmung geladen.'
+          : 'Recenziile Herold se încarcă numai după acordul dumneavoastră.'}
+      </p>
+
+      <button
+        type="button"
+        onClick={() => {
+          window.dispatchEvent(new Event('ttom-open-cookie-settings'));
+        }}
+        className="text-green-400 hover:text-green-300 text-sm font-bold underline"
+      >
+        {currentLang === 'de' ? 'Cookie-Einstellungen' : 'Setări cookie-uri'}
+      </button>
+    </div>
+  }
+>
+  <HeroldReviews />
+</ConsentGate>
         </div>
 
       </div>
@@ -999,7 +1032,36 @@ return (
 <div className="lg:col-span-1 bg-white/95 rounded-2xl shadow-xl border border-white/50 overflow-hidden flex flex-col">
 
   {/* GOOGLE MAPS KARTE */}
-  <div className="w-full h-[280px]">
+  
+<div className="w-full h-[280px]">
+  <ConsentGate
+  category="googleMaps"
+  fallback={
+      <div className="w-full h-full bg-gray-200 flex flex-col items-center justify-center gap-4 p-5 text-center">
+        <p className="text-gray-700 text-sm">
+          Google Maps wird erst nach Ihrer Zustimmung geladen.
+        </p>
+
+        <button
+          type="button"
+          onClick={() => {
+            localStorage.setItem(
+              'ttom-cookie-consent',
+              JSON.stringify({
+                necessary: true,
+                external: true,
+                date: new Date().toISOString(),
+              })
+            );
+            window.dispatchEvent(new Event('ttom-consent-updated'));
+          }}
+          className="bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-3 rounded-xl"
+        >
+          Google Maps laden
+        </button>
+      </div>
+    }
+  >
     <iframe
       title="TTOM Innsbruck - Standort"
       src="https://maps.google.com/maps?q=47.2686595,11.4137567&z=17&output=embed"
@@ -1010,7 +1072,9 @@ return (
       referrerPolicy="no-referrer-when-downgrade"
       allowFullScreen
     />
-  </div>
+  </ConsentGate>
+</div>
+
 
   {/* FIRMENDATEN */}
   <div className="p-6 flex flex-col flex-grow">
@@ -1293,6 +1357,17 @@ return (
           <a href="/datenschutz" className="hover:text-green-400 transition">
             Datenschutz
   </a>
+</li>
+<li>
+  <button
+    type="button"
+    onClick={() => {
+      window.dispatchEvent(new Event('ttom-open-cookie-settings'));
+    }}
+    className="hover:text-green-400 transition"
+  >
+    {currentLang === 'de' ? 'Cookie-Einstellungen' : 'Setări cookie-uri'}
+  </button>
 </li>
         </ul>
       </div>
