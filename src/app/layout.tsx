@@ -2,7 +2,7 @@
 
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Manrope } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
@@ -17,7 +17,10 @@ const geistMono = Geist({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+});
 export const metadata: Metadata = {
   metadataBase: new URL("https://ttransport.at"),
 

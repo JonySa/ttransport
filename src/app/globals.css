@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap');
+
 @import "tailwindcss";
 
 
@@ -33,7 +33,18 @@ body {
   background-color: #000;
   color: var(--foreground);
   font-family: var(--font-sans);
+  h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
 }
+}
+
 
 /* FUNDAL TTOM - DESKTOP */
 .ttom-page-background {
@@ -48,12 +59,12 @@ body {
 /* FUNDAL TTOM - MOBIL */
 @media (max-width: 768px) {
   .ttom-page-background {
-    background-image: url('/mobil-pattern.png');
+   
     background-size: 100% auto;
     background-position: center top;
-    background-repeat: repeat-y;
+    background-repeat: no-repeat;
     background-attachment: scroll;
-    background-color: #000;
+    background-color: #4e4e4e57;
   }
 
   #about,

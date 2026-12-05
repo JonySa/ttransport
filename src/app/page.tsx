@@ -569,8 +569,9 @@ return (
           <div className="flex items-center gap-2">
 
             <button
-              onClick={() => {
+onClick={() => {
   setCurrentLang('ro');
+  localStorage.setItem('ttom-language', 'ro');
   window.dispatchEvent(
     new CustomEvent('ttom-language-change', { detail: 'ro' })
   );
@@ -586,8 +587,9 @@ return (
             </button>
 
             <button
-              onClick={() => {
+             onClick={() => {
   setCurrentLang('de');
+  localStorage.setItem('ttom-language', 'de');
   window.dispatchEvent(
     new CustomEvent('ttom-language-change', { detail: 'de' })
   );
@@ -707,12 +709,12 @@ return (
   </p>
 </section>
 {/* SEPARATOR PREMIUM */}
-<div className="flex items-center justify-center gap-5 max-w-md mx-auto py-8 px-6">
-  <div className="h-px flex-1 bg-gradient-to-r from-transparent to-green-500/60" />
+<div className="flex items-center justify-center gap-5 md:gap-7 max-w-md md:max-w-xl mx-auto py-8 md:py-10 px-6">
+  <div className="h-[2px] md:h-[4px] lg:h-[5px] flex-1 bg-gradient-to-r from-transparent to-green-500/60" />
 
-  <div className="w-3 h-3 rotate-45 border border-green-400 shadow-[0_0_10px_rgba(74,222,128,0.6)]" />
+  <div className="w-4 h-4 md:w-5 md:h-5 rotate-45 border border-green-400 shadow-[0_0_14px_rgba(74,222,128,0.7)]" />
 
-  <div className="h-px flex-1 bg-gradient-to-l from-transparent to-green-500/60" />
+  <div className="h-[2px] md:h-[4px] lg:h-[5px] flex-1 bg-gradient-to-l from-transparent to-green-500/60" />
 </div>
 
 <section id="services" className="py-8 sm:py-20 px-6">
@@ -735,7 +737,7 @@ return (
         type="button"
         onClick={() => scrollServices(-1)}
         aria-label="Serviciul anterior"
-        className="w-12 h-12 rounded-full bg-white/10 border border-white/30 text-white text-2xl hover:bg-yellow-400 hover:text-black transition"
+        className="w-9 h-9 sm:w-12 sm:h-12 rounded-full bg-[#071b18]/80 border border-emerald-500/40 text-white text-xl sm:text-2xl shadow-lg shadow-black/30 hover:bg-emerald-500 hover:border-emerald-400 hover:text-white hover:shadow-emerald-500/30 hover:scale-105 active:scale-95 transition-all duration-300"
       >
         ‹
       </button>
@@ -744,7 +746,7 @@ return (
         type="button"
         onClick={() => scrollServices(1)}
         aria-label="Serviciul următor"
-        className="w-12 h-12 rounded-full bg-white/10 border border-white/30 text-white text-2xl hover:bg-yellow-400 hover:text-black transition"
+        className="w-9 h-9 sm:w-12 sm:h-12 rounded-full bg-[#071b18]/80 border border-emerald-500/40 text-white text-xl sm:text-2xl shadow-lg shadow-black/30 hover:bg-emerald-500 hover:border-emerald-400 hover:text-white hover:shadow-emerald-500/30 hover:scale-105 active:scale-95 transition-all duration-300"
       >
         ›
       </button>
@@ -809,12 +811,12 @@ return (
   </div>
 </section>
 {/* SEPARATOR PREMIUM */}
-<div className="flex items-center justify-center gap-3 max-w-xs mx-auto py-5 px-6">
-  <div className="h-px flex-1 bg-gradient-to-r from-transparent to-green-500/60" />
+<div className="flex items-center justify-center gap-5 md:gap-7 max-w-md md:max-w-xl mx-auto py-8 md:py-10 px-6">
+  <div className="h-[2px] md:h-[4px] lg:h-[5px] flex-1 bg-gradient-to-r from-transparent to-green-500/60" />
 
-  <div className="w-2 h-2 rotate-45 border border-green-400 shadow-[0_0_8px_rgba(74,222,128,0.5)]" />
+  <div className="w-4 h-4 md:w-5 md:h-5 rotate-45 border border-green-400 shadow-[0_0_14px_rgba(74,222,128,0.7)]" />
 
-  <div className="h-px flex-1 bg-gradient-to-l from-transparent to-green-500/60" />
+  <div className="h-[2px] md:h-[4px] lg:h-[5px] flex-1 bg-gradient-to-l from-transparent to-green-500/60" />
 </div>
 <section id="why-us" className="py-8 sm:py-16 px-4 sm:px-6">
   <div className="max-w-7xl mx-auto">
@@ -1349,13 +1351,14 @@ return (
           <li><a href="#about" className="hover:text-white transition">{t.nav.about}</a></li>
           <li><a href="#gallery" className="hover:text-white transition">{t.nav.gallery}</a></li>
           <li><a href="#contact" className="hover:text-white transition">{t.nav.contact}</a></li>
-          <li><a href="/impressum" className="hover:text-green-400 transition">
-            Impressum
-          </a>
-        </li>
-        <li>
-          <a href="/datenschutz" className="hover:text-green-400 transition">
-            Datenschutz
+          <li>
+  <a href="/impressum" className="hover:text-green-400 transition">
+    {currentLang === 'de' ? 'Impressum' : 'Informații legale'}
+  </a>
+</li>
+<li>
+  <a href="/datenschutz" className="hover:text-green-400 transition">
+    {currentLang === 'de' ? 'Datenschutz' : 'Protecția datelor'}
   </a>
 </li>
 <li>
