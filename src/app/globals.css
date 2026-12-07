@@ -46,26 +46,17 @@ h6 {
 }
 
 
-/* FUNDAL TTOM - DESKTOP */
+/* FUNDAL TTOM - DESKTOP SI MOBIL */
 .ttom-page-background {
   min-height: 100vh;
-  background-image: url('/poza00.jpg');
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-color: #071b18;
 }
 
-/* FUNDAL TTOM - MOBIL */
-@media (max-width: 768px) {
-  .ttom-page-background {
-   
-    background-size: 100% auto;
-    background-position: center top;
-    background-repeat: no-repeat;
-    background-attachment: scroll;
-    background-color: #4e4e4e57;
-  }
+/* FUNDAL TTOM - DESKTOP SI MOBIL */
+.ttom-page-background {
+  min-height: 100vh;
+  background-color: #071b18;
+}
 
   #about,
   #services,
@@ -73,7 +64,7 @@ h6 {
     background-image: none;
     background-color: transparent;
   }
-}
+
 
 
 .higlite {
