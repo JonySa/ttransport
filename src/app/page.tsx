@@ -1498,9 +1498,19 @@ export default function Home() {
               © {new Date().getFullYear()} TTOM Innsbruck – {t.rights}
             </p>
 
-            <p className="font-medium">
-              Made with ❤️ by <span className="text-gold font-bold">Monarch Digital</span>
-            </p>
+           
+<p className="font-medium">
+  Made with ❤️ by{" "}
+  <a
+    href="https://monarch-digital-delta.vercel.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-gold font-bold hover:text-white transition-colors"
+  >
+    Monarch Digital
+  </a>
+</p>
+
 
           </div>
         </div>
