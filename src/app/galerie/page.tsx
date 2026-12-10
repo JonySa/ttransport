@@ -5,6 +5,11 @@ import { useEffect, useState } from 'react';
 
 export default function GaleriePage() {
   const [language, setLanguage] = useState<'de' | 'ro'>('de');
+  const [selectedMedia, setSelectedMedia] = useState<{
+  src: string;
+  type: 'image' | 'video';
+  alt: string;
+} | null>(null);
 
   useEffect(() => {
     const savedLanguage = localStorage.getItem('ttom-language');
@@ -89,25 +94,55 @@ export default function GaleriePage() {
     </div>
 </div>
     
+
 {/* CARDURI CATEGORII */}
 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
 
   {/* UMZÜGE */}
   <div className="group overflow-hidden rounded-2xl border border-green-500/20 bg-linear-to-br from-[#12352b] to-[#071b18] hover:border-green-500/60 transition-all duration-300">
 
-    <div className="aspect-16/10 overflow-hidden bg-black/30">
-      <img
-        src="/galerie/IMG-20261207-WA0005.jpg"
-        alt="Montierter Kleiderschrank – TTOM Innsbruck"
-        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-      />
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 bg-black/30">
+
+      <div className="aspect-16/10 overflow-hidden">
+        <img
+          src="/galerie/IMG-20261207-WA0005.jpg"
+          alt="Montierter Kleiderschrank – TTOM Innsbruck"
+          onClick={() => setSelectedMedia({
+            src: '/galerie/IMG-20261207-WA0005.jpg',
+            type: 'image',
+            alt: 'Montierter Kleiderschrank – TTOM Innsbruck'
+          })}
+          className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+        />
+      </div>
+
+      <div
+        className="aspect-16/10 overflow-hidden bg-black cursor-pointer"
+        onClick={() => setSelectedMedia({
+          src: '/galerie/ttom-moebel-demontage.mp4',
+          type: 'video',
+          alt: 'Möbeldemontage – TTOM Innsbruck'
+        })}
+      >
+        <video
+          playsInline
+          preload="metadata"
+          muted
+          className="w-full h-full object-cover pointer-events-none"
+        >
+          <source src="/galerie/ttom-moebel-demontage.mp4" type="video/mp4" />
+        </video>
+        <p className="text-center text-xs text-green-400 py-1">
+          ▶ {language === 'de' ? 'Video ansehen' : 'Vezi videoclipul'}
+        </p>
+      </div>
+
     </div>
 
     <div className="p-7 sm:p-9">
       <h3 className="text-xl sm:text-2xl font-bold mb-3">
         {language === 'de' ? 'Umzüge' : 'Mutări'}
       </h3>
-
       <p className="text-gray-300 leading-relaxed">
         {language === 'de'
           ? 'Professionelle Umzüge mit Sorgfalt, Aufmerksamkeit und zuverlässiger Organisation.'
@@ -123,12 +158,23 @@ export default function GaleriePage() {
       <img
         src="/galerie/IMG-20261207-WA0006.jpg"
         alt="Sorgfältig verpackte Möbel – TTOM Innsbruck"
-        className="w-full h-full object-cover"
+        onClick={() => setSelectedMedia({
+          src: '/galerie/IMG-20261207-WA0006.jpg',
+          type: 'image',
+          alt: 'Sorgfältig verpackte Möbel – TTOM Innsbruck'
+        })}
+        className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
       />
+
       <img
         src="/galerie/IMG-20261207-WA0007.jpg"
         alt="Verpackte Möbel für den Transport – TTOM Innsbruck"
-        className="w-full h-full object-cover border-l border-green-500/20"
+        onClick={() => setSelectedMedia({
+          src: '/galerie/IMG-20261207-WA0007.jpg',
+          type: 'image',
+          alt: 'Verpackte Möbel – TTOM Innsbruck'
+        })}
+        className="w-full h-full object-cover border-l border-green-500/20 cursor-pointer hover:scale-105 transition-transform duration-500"
       />
     </div>
 
@@ -136,7 +182,6 @@ export default function GaleriePage() {
       <h3 className="text-xl sm:text-2xl font-bold mb-3">
         {language === 'de' ? 'Möbeltransporte' : 'Transport mobilier'}
       </h3>
-
       <p className="text-gray-300 leading-relaxed">
         {language === 'de'
           ? 'Sicherer Transport von Möbeln. Sorgfältig verpackt und zuverlässig transportiert.'
@@ -148,28 +193,31 @@ export default function GaleriePage() {
   {/* ENTRÜMPELUNGEN */}
   <div className="group overflow-hidden rounded-2xl border border-green-500/20 bg-linear-to-br from-[#12352b] to-[#071b18] hover:border-green-500/60 transition-all duration-300">
 
-    <div className="relative aspect-16/10 overflow-hidden bg-black">
+    <div
+      className="relative aspect-16/10 overflow-hidden bg-black cursor-pointer"
+      onClick={() => setSelectedMedia({
+        src: '/galerie/VID-20261205-WA0002.mp4',
+        type: 'video',
+        alt: 'Entrümpelungen – TTOM Innsbruck'
+      })}
+    >
       <video
-        controls
         playsInline
         preload="metadata"
-        className="w-full h-full object-cover"
+        muted
+        className="w-full h-full object-cover pointer-events-none"
       >
-        <source
-          src="/galerie/VID-20261205-WA0002.mp4"
-          type="video/mp4"
-        />
-        {language === 'de'
-          ? 'Ihr Browser unterstützt dieses Video nicht.'
-          : 'Browserul nu acceptă acest videoclip.'}
+        <source src="/galerie/VID-20261205-WA0002.mp4" type="video/mp4" />
       </video>
+      <p className="absolute bottom-3 left-0 right-0 text-center text-sm text-green-400">
+        ▶ {language === 'de' ? 'Video ansehen' : 'Vezi videoclipul'}
+      </p>
     </div>
 
     <div className="p-7 sm:p-9">
       <h3 className="text-xl sm:text-2xl font-bold mb-3">
         {language === 'de' ? 'Entrümpelungen' : 'Debarasări'}
       </h3>
-
       <p className="text-gray-300 leading-relaxed">
         {language === 'de'
           ? 'Einblicke in unsere Räumungsarbeiten – sorgfältig und zuverlässig durchgeführt.'
@@ -181,22 +229,34 @@ export default function GaleriePage() {
   {/* UNSER TRANSPORT */}
   <div className="group overflow-hidden rounded-2xl border border-green-500/20 bg-linear-to-br from-[#12352b] to-[#071b18] hover:border-green-500/60 transition-all duration-300">
 
-    <div className="aspect-16/10 flex items-center justify-center bg-black/30">
-      <div className="text-center">
-        <span className="text-5xl text-[#d5b36b]">▣</span>
-        <p className="text-gray-500 text-sm mt-3">
-          {language === 'de'
-            ? 'Weitere Fotos folgen'
-            : 'Urmează fotografii noi'}
-        </p>
-      </div>
+    <div className="grid grid-cols-2 aspect-16/10 bg-black/30">
+      <img
+        src="/galerie/ttom-transport-van-01.jpg"
+        alt="TTOM Innsbruck Transporter – Fahrzeug 1"
+        onClick={() => setSelectedMedia({
+          src: '/galerie/ttom-transport-van-01.jpg',
+          type: 'image',
+          alt: 'TTOM Innsbruck Transporter – Fahrzeug 1'
+        })}
+        className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+      />
+
+      <img
+        src="/galerie/ttom-transport-van-02.jpg"
+        alt="TTOM Innsbruck Transporter – Fahrzeug 2"
+        onClick={() => setSelectedMedia({
+          src: '/galerie/ttom-transport-van-02.jpg',
+          type: 'image',
+          alt: 'TTOM Innsbruck Transporter – Fahrzeug 2'
+        })}
+        className="w-full h-full object-cover border-l border-green-500/20 cursor-pointer hover:scale-105 transition-transform duration-500"
+      />
     </div>
 
     <div className="p-7 sm:p-9">
       <h3 className="text-xl sm:text-2xl font-bold mb-3">
         {language === 'de' ? 'Unser Transport' : 'Transportul nostru'}
       </h3>
-
       <p className="text-gray-300 leading-relaxed">
         {language === 'de'
           ? 'Einblicke in unsere Fahrzeuge, Transporte und tägliche Arbeit.'
@@ -206,6 +266,50 @@ export default function GaleriePage() {
   </div>
 
 </div>
+
+{/* LIGHTBOX – FEREASTRA FOTO / VIDEO */}
+{selectedMedia && (
+  <div
+    className="fixed inset-0 z-100 bg-black/95 backdrop-blur-md flex items-center justify-center p-3 sm:p-8"
+    onClick={() => setSelectedMedia(null)}
+  >
+    <button
+      type="button"
+      onClick={() => setSelectedMedia(null)}
+      aria-label="Close"
+      className="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-green-600 text-white text-3xl flex items-center justify-center transition"
+    >
+      ×
+    </button>
+
+    <div
+      className="relative w-full max-w-6xl flex items-center justify-center"
+      onClick={(event) => event.stopPropagation()}
+    >
+      {selectedMedia.type === 'image' ? (
+        <img
+          src={selectedMedia.src}
+          alt={selectedMedia.alt}
+          className="max-w-full max-h-[85vh] object-contain rounded-lg"
+        />
+      ) : (
+        <video
+          key={selectedMedia.src}
+          src={selectedMedia.src}
+          controls
+          autoPlay
+          playsInline
+          className="w-full max-h-[85vh] rounded-lg"
+        >
+          {language === 'de'
+            ? 'Ihr Browser unterstützt dieses Video nicht.'
+            : 'Browserul nu acceptă acest videoclip.'}
+        </video>
+      )}
+    </div>
+  </div>
+)}
+
 
 </section>
 
