@@ -1219,8 +1219,10 @@ export default function Home() {
                 </div>
 
                 <p className="text-sm text-gray-500 mb-5">
-                  Standort unseres Lagers
-                </p>
+  {currentLang === 'de'
+    ? 'Lagerstandort – Besuche nur nach Vereinbarung.'
+    : 'Locația depozitului – vizite numai cu programare.'}
+</p>
 
                 {/* GOOGLE MAPS BUTTON */}
                 <a
@@ -1233,7 +1235,9 @@ export default function Home() {
                 </a>
 
                 <p className="text-xs text-gray-500 text-center mt-3">
-                  Öffnen Sie unseren Standort in Google Maps und lassen Sie sich bequem eine Route anzeigen.
+                  {currentLang === 'de'
+                    ? 'Öffnen Sie unseren Standort in Google Maps und lassen Sie sich bequem eine Route anzeigen.'
+                    : 'Deschide locația noastră în Google Maps și lasă-ne să-ți arătăm o rută comodă.'}
                 </p>
 
               </div>
@@ -1267,11 +1271,11 @@ export default function Home() {
                 <p className="text-gray-800 font-semibold text-base">
                   Egerdachstraße 34, 6020 Innsbruck
                 </p>
-                <p className="text-gray-600 text-sm mt-2 leading-relaxed">
-                  {currentLang === 'de'
-                    ? 'Sie finden uns an unserem Standort in Innsbruck.'
-                    : 'Ne găsești la sediul nostru din Innsbruck.'}
-                </p>
+               <p className="text-gray-600 text-sm mt-2 leading-relaxed">
+  {currentLang === 'de'
+    ? 'Unser Lagerstandort in Innsbruck. Besuche bitte nur nach vorheriger Vereinbarung.'
+    : 'Locația depozitului nostru din Innsbruck. Vizitele se fac numai cu programare prealabilă.'}
+</p>
               </div>
 
               <div>

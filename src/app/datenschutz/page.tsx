@@ -1,9 +1,7 @@
 'use client';
 
 
-import type { FormEvent } from 'react';
-import ConsentGate from "../components/ConsentGate";
-import { useEffect, useState, useRef } from 'react';
+import { useEffect, useState } from 'react';
 export default function Datenschutz() {
   const [language, setLanguage] = useState<'de' | 'ro'>('de');
 
@@ -113,6 +111,11 @@ export default function Datenschutz() {
       ? 'Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) sowie gegebenenfalls Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Bearbeitung von Anfragen).'
       : 'Temeiul juridic îl constituie art. 6 alin. (1) lit. b din GDPR (demersuri precontractuale) și, după caz, art. 6 alin. (1) lit. f din GDPR (interesul legitim de a procesa solicitările).'}
   </p>
+ <p className="mt-3">
+  {language === 'de'
+    ? 'Die Anfragen werden nur so lange aufbewahrt, wie dies für die Bearbeitung und Nachverfolgung erforderlich ist. Sobald die Daten nicht mehr benötigt werden, werden sie gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.'
+    : 'Solicitările sunt păstrate numai atât timp cât este necesar pentru procesarea și urmărirea acestora. După ce datele nu mai sunt necesare, acestea sunt șterse, cu excepția cazurilor în care există obligații legale de păstrare.'}
+</p>
 </section>
 
 
@@ -121,11 +124,11 @@ export default function Datenschutz() {
   <h2 className="text-2xl font-bold text-green-400 mb-3">
     {language === 'de' ? '4. E-Mail-Dienst Gmail' : '4. Serviciul de e-mail Gmail'}
   </h2>
-  <p>
-    {language === 'de'
-      ? 'Für den Empfang und die Bearbeitung von Kontaktanfragen verwenden wir Gmail, einen Dienst von Google. Dabei können die übermittelten Nachrichten und darin enthaltenen personenbezogenen Daten durch Google verarbeitet werden.'
-      : 'Pentru primirea și procesarea solicitărilor de contact folosim Gmail, un serviciu oferit de Google. În acest proces, mesajele transmise și datele cu caracter personal incluse în acestea pot fi prelucrate de Google.'}
-  </p>
+ <p>
+  {language === 'de'
+    ? 'Wir verwenden Gmail, einen Dienst von Google, ausschließlich zum Empfang und Lesen der über unser Kontaktformular übermittelten Anfragen. Dabei können die Nachrichten und die darin enthaltenen personenbezogenen Daten durch Google verarbeitet werden.'
+    : 'Utilizăm Gmail, un serviciu oferit de Google, exclusiv pentru primirea și citirea solicitărilor transmise prin formularul nostru de contact. În acest proces, mesajele și datele cu caracter personal incluse în acestea pot fi prelucrate de Google.'}
+</p>
   <p className="mt-3">
     {language === 'de'
       ? 'Weitere Informationen finden Sie in der'
@@ -163,17 +166,31 @@ export default function Datenschutz() {
   </p>
 
   <p className="mt-3">
+  {language === 'de'
+    ? 'Nach Ihrer Einwilligung können insbesondere Ihre IP-Adresse und technische Informationen über Ihren Browser an Google übermittelt werden. Eine Verarbeitung oder Übermittlung von Daten in Länder außerhalb des Europäischen Wirtschaftsraums kann nicht ausgeschlossen werden. Informationen zu den Datenschutz- und Datenübertragungsregelungen von Google finden Sie hier:'
+    : 'După acordarea consimțământului, adresa dumneavoastră IP și informații tehnice despre browser pot fi transmise către Google. Nu poate fi exclusă prelucrarea sau transferarea datelor în țări din afara Spațiului Economic European. Informații despre măsurile Google privind protecția și transferul datelor găsiți aici:'}
+  <a
+    href="https://policies.google.com/privacy/frameworks"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-green-400 hover:underline ml-1"
+  >
     {language === 'de'
-      ? 'Nach Ihrer Einwilligung können insbesondere Ihre IP-Adresse und technische Informationen über Ihren Browser an Google übermittelt werden. Dabei kann auch eine Verarbeitung von Daten außerhalb der Europäischen Union nicht ausgeschlossen werden.'
-      : 'După acordarea consimțământului, adresa dumneavoastră IP și informații tehnice despre browser pot fi transmise către Google. Nu poate fi exclusă nici prelucrarea datelor în afara Uniunii Europene.'}
-  </p>
+      ? 'Google – Datenschutz und Datenübertragungen'
+      : 'Google – Protecția și transferul datelor'}
+  </a>.
+</p>
 
   <p className="mt-3">
     {language === 'de'
       ? 'Sie können Ihre Einwilligung jederzeit über die Cookie-Einstellungen unserer Website ändern oder widerrufen.'
       : 'Vă puteți modifica sau retrage consimțământul în orice moment, prin intermediul setărilor pentru cookie-uri de pe site-ul nostru.'}
   </p>
-
+<p className="mt-3">
+  {language === 'de'
+    ? 'Die Rechtsgrundlage für das Laden von Google Maps und die damit verbundene Verarbeitung personenbezogener Daten ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO sowie § 165 Abs. 3 TKG 2021.'
+    : 'Temeiul juridic pentru încărcarea Google Maps și prelucrarea asociată a datelor cu caracter personal este consimțământul dumneavoastră, conform art. 6 alin. (1) lit. a din GDPR și § 165 alin. (3) din TKG 2021.'}
+</p>
   <p className="mt-3">
     {language === 'de'
       ? 'Weitere Informationen finden Sie in der'
@@ -219,18 +236,24 @@ export default function Datenschutz() {
       ? 'Sie können Ihre Einwilligung jederzeit über die Cookie-Einstellungen unserer Website ändern oder widerrufen.'
       : 'Vă puteți modifica sau retrage consimțământul în orice moment, prin intermediul setărilor pentru cookie-uri de pe site-ul nostru.'}
   </p>
-
+<p className="mt-3">
+  {language === 'de'
+    ? 'Die Rechtsgrundlage für das Laden des HEROLD-Bewertungs-Widgets und die damit verbundene Verarbeitung personenbezogener Daten ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO sowie § 165 Abs. 3 TKG 2021.'
+    : 'Temeiul juridic pentru încărcarea widgetului de recenzii HEROLD și prelucrarea asociată a datelor cu caracter personal este consimțământul dumneavoastră, conform art. 6 alin. (1) lit. a din GDPR și § 165 alin. (3) din TKG 2021.'}
+</p>
   <p className="mt-3">
     {language === 'de'
       ? 'Weitere Informationen finden Sie auf der'
       : 'Puteți găsi informații suplimentare pe'}
     <a
-      href="https://www.herold.at/"
+     href="https://www.herold.at/datenschutzerklaerung/"
       target="_blank"
       rel="noopener noreferrer"
       className="text-green-400 hover:underline ml-1"
     >
-      {language === 'de' ? 'Website von HEROLD' : 'site-ul HEROLD'}
+     {language === 'de'
+  ? 'Datenschutzerklärung von HEROLD'
+  : 'Politica de confidențialitate HEROLD'}
     </a>.
   </p>
 </section>
@@ -240,16 +263,17 @@ export default function Datenschutz() {
   <h2 className="text-2xl font-bold text-green-400 mb-3">
     7. Vercel Analytics
   </h2>
-  <p>
-    {language === 'de'
-      ? 'Wir verwenden Vercel Web Analytics, um anonymisierte Informationen über die Nutzung unserer Website zu erhalten. Dies hilft uns, die Website zu verbessern.'
-      : 'Utilizăm Vercel Web Analytics pentru a obține informații anonimizate despre modul în care este utilizat site-ul nostru. Acest lucru ne ajută să îmbunătățim site-ul.'}
-  </p>
-  <p className="mt-3">
-    {language === 'de'
-      ? 'Laut Anbieter verwendet Vercel Web Analytics keine Cookies und speichert anonymisierte Nutzungsdaten, beispielsweise aufgerufene Seiten, Browser- und Geräteinformationen.'
-      : 'Potrivit furnizorului, Vercel Web Analytics nu utilizează cookie-uri și colectează date anonimizate despre utilizare, precum paginile accesate și informații despre browser și dispozitiv.'}
-  </p>
+ <p>
+  {language === 'de'
+    ? 'Wir verwenden Vercel Web Analytics, um aggregierte Statistiken über die Nutzung unserer Website zu erhalten und deren Nutzung besser zu verstehen.'
+    : 'Utilizăm Vercel Web Analytics pentru a obține statistici agregate despre utilizarea site-ului și pentru a înțelege mai bine modul în care acesta este folosit.'}
+</p>
+
+<p className="mt-3">
+  {language === 'de'
+    ? 'Laut Vercel werden keine Drittanbieter-Cookies verwendet. Zur Ermittlung der Besucherstatistiken wird ein Hash aus der eingehenden Anfrage erstellt, der nach 24 Stunden automatisch verworfen wird. Die erfassten Daten umfassen beispielsweise aufgerufene Seiten, Referrer, Browser- und Geräteinformationen sowie ungefähre Standortinformationen.'
+    : 'Potrivit Vercel, nu sunt utilizate cookie-uri ale terților. Pentru calcularea statisticilor vizitatorilor se generează un hash pe baza solicitării primite, care este eliminat automat după 24 de ore. Datele colectate pot include paginile accesate, sursa vizitei, informații despre browser și dispozitiv, precum și informații aproximative despre locație.'}
+</p>
   <p className="mt-3">
     {language === 'de' ? 'Weitere Informationen:' : 'Informații suplimentare:'}
     <a
@@ -269,15 +293,16 @@ export default function Datenschutz() {
     8. Vercel Speed Insights
   </h2>
   <p>
-    {language === 'de'
-      ? 'Wir verwenden Vercel Speed Insights zur Messung und Verbesserung der technischen Leistung unserer Website. Dabei werden technische Leistungsdaten wie Ladezeiten, Browsertyp, Gerätetyp und Betriebssystem verarbeitet.'
-      : 'Utilizăm Vercel Speed Insights pentru a măsura și îmbunătăți performanța tehnică a site-ului nostru. În acest scop sunt prelucrate date tehnice privind performanța, precum timpii de încărcare, tipul browserului, tipul dispozitivului și sistemul de operare.'}
-  </p>
-  <p className="mt-3">
-    {language === 'de'
-      ? 'Laut Anbieter dienen diese Daten der anonymisierten Auswertung der Website-Performance.'
-      : 'Potrivit furnizorului, aceste date sunt utilizate pentru analiza anonimizată a performanței site-ului.'}
-  </p>
+  {language === 'de'
+    ? 'Wir verwenden Vercel Speed Insights, um die technische Leistung unserer Website anhand von Kennzahlen wie den Core Web Vitals zu messen und zu verbessern.'
+    : 'Utilizăm Vercel Speed Insights pentru a măsura și îmbunătăți performanța tehnică a site-ului nostru, folosind indicatori precum Core Web Vitals.'}
+</p>
+
+<p className="mt-3">
+  {language === 'de'
+    ? 'Laut Vercel erfolgt die Erfassung der Messwerte anonym. Die Daten werden nicht mit einzelnen Besuchern oder deren IP-Adressen verknüpft. Erfasst werden können beispielsweise aufgerufene Seiten, Browser, Gerätetyp, Betriebssystem, Land und technische Leistungskennzahlen.'
+    : 'Potrivit Vercel, măsurătorile sunt colectate în mod anonim. Datele nu sunt asociate vizitatorilor individuali sau adreselor lor IP. Pot fi înregistrate, de exemplu, paginile accesate, browserul, tipul dispozitivului, sistemul de operare, țara și indicatorii tehnici de performanță.'}
+</p>
   <p className="mt-3">
     {language === 'de' ? 'Weitere Informationen:' : 'Informații suplimentare:'}
     <a
@@ -297,16 +322,19 @@ export default function Datenschutz() {
   <h2 className="text-2xl font-bold text-green-400 mb-3">
     9. Hosting
   </h2>
-  <p>
-    {language === 'de'
-      ? 'Unsere Website wird über die Plattform Vercel bereitgestellt. Beim Besuch der Website können technisch notwendige Daten verarbeitet werden, beispielsweise IP-Adresse, Zugriffszeitpunkt, Browserinformationen und Server-Logdaten.'
-      : 'Site-ul nostru este găzduit prin intermediul platformei Vercel. La vizitarea site-ului pot fi prelucrate date tehnice necesare, cum ar fi adresa IP, momentul accesului, informațiile despre browser și datele de jurnal ale serverului.'}
-  </p>
-  <p className="mt-3">
-    {language === 'de'
-      ? 'Diese Verarbeitung dient der sicheren und zuverlässigen Bereitstellung der Website.'
-      : 'Această prelucrare are scopul de a asigura furnizarea sigură și fiabilă a site-ului.'}
-  </p>
+  
+<p>
+  {language === 'de'
+    ? 'Beim Besuch unserer Website verarbeitet Vercel als Hosting-Anbieter technische Informationen, die für die Bereitstellung und Sicherheit der Website erforderlich sein können. Dazu gehören insbesondere IP-Adresse, Zugriffszeitpunkt, aufgerufene URL, Browser- und Geräteinformationen, technische Diagnosedaten sowie Server- und Zugriffsprotokolle. Aus der IP-Adresse können außerdem ungefähre Standortinformationen wie Stadt oder Land abgeleitet werden.'
+    : 'La vizitarea site-ului nostru, Vercel, în calitate de furnizor de găzduire, poate prelucra informații tehnice necesare furnizării și securității site-ului. Acestea pot include adresa IP, momentul accesării, adresa URL accesată, informații despre browser și dispozitiv, date tehnice de diagnosticare, precum și jurnale de server și de acces. De asemenea, din adresa IP pot fi deduse informații aproximative despre locație, precum orașul sau țara.'}
+</p>
+
+<p className="mt-3">
+  {language === 'de'
+    ? 'Die Verarbeitung dient der sicheren, stabilen und zuverlässigen Bereitstellung unserer Website sowie dem Schutz vor Missbrauch und Sicherheitsrisiken. Die Rechtsgrundlage ist unser berechtigtes Interesse gemäß Art. 6 Abs. 1 lit. f DSGVO.'
+    : 'Prelucrarea are scopul de a asigura furnizarea sigură, stabilă și fiabilă a site-ului nostru, precum și protecția împotriva utilizării abuzive și a riscurilor de securitate. Temeiul juridic este interesul nostru legitim, conform art. 6 alin. (1) lit. f din GDPR.'}
+</p>
+
   <p className="mt-3">
     {language === 'de'
       ? 'Weitere Informationen finden Sie in der'
@@ -362,6 +390,13 @@ export default function Datenschutz() {
       ? 'Sie können Ihre Einstellungen jederzeit über den Link „Cookie-Einstellungen“ auf unserer Website ändern oder Ihre Einwilligung widerrufen.'
       : 'Vă puteți modifica oricând setările sau retrage consimțământul prin intermediul linkului „Setări cookie-uri” de pe site-ul nostru.'}
   </p>
+
+<p className="mt-3">
+  {language === 'de'
+    ? 'Vercel Web Analytics und Vercel Speed Insights werden unabhängig von den oben genannten Cookie-Einstellungen verwendet. Laut Vercel verwenden diese Dienste keine Cookies. Sie erfassen anonymisierte Nutzungsstatistiken beziehungsweise technische Leistungsdaten, wie in den jeweiligen Abschnitten dieser Datenschutzerklärung beschrieben.'
+    : 'Vercel Web Analytics și Vercel Speed Insights sunt utilizate independent de setările de cookie menționate mai sus. Potrivit Vercel, aceste servicii nu utilizează cookie-uri. Ele colectează statistici anonimizate privind utilizarea site-ului, respectiv date tehnice despre performanță, așa cum este descris în secțiunile corespunzătoare ale acestei politici de confidențialitate.'}
+</p>
+
 </section>
 
 
@@ -383,6 +418,13 @@ export default function Datenschutz() {
     <li>{language === 'de' ? 'Recht auf Widerspruch' : 'Dreptul de opoziție'}</li>
     <li>{language === 'de' ? 'Recht auf Widerruf einer erteilten Einwilligung' : 'Dreptul de a retrage consimțământul acordat'}</li>
   </ul>
+
+<p className="mt-3">
+  {language === 'de'
+    ? 'Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt davon unberührt.'
+    : 'Consimțământul acordat poate fi retras oricând, cu efect pentru viitor. Retragerea nu afectează legalitatea prelucrării efectuate înainte de aceasta.'}
+</p>
+
   <p className="mt-3">
     {language === 'de'
       ? 'Zur Ausübung Ihrer Rechte können Sie uns jederzeit unter folgender E-Mail-Adresse kontaktieren:'

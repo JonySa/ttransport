@@ -80,22 +80,32 @@ export default function ImpressumPage() {
               {language === 'de' ? 'Gewerbeangaben' : 'Datele autorizației comerciale'}
             </h2>
             <p>GISA-Zahl: 40356525</p>
-            <p>
-              {language === 'de' ? 'Gewerbestandort:' : 'Sediul activității:'}{' '}
-              6063 Rum, Österreich
-            </p>
+           <p>
+  {language === 'de' ? 'Gewerbestandort:' : 'Sediul activității:'}{' '}
+  Dörferstraße 20, Tür 1, 6063 Rum, Österreich
+</p>
           </div>
+<div>
+  <strong>
+    {language === 'de'
+      ? 'Gewerbebehörde:'
+      : 'Autoritatea comercială competentă:'}
+  </strong>
+  <p>Bezirkshauptmannschaft Innsbruck</p>
+</div>
+<div>
+  <h2 className="text-xl font-semibold text-green-400 mb-2">
+    {language === 'de'
+      ? 'Unternehmensgegenstand'
+      : 'Obiectul de activitate'}
+  </h2>
+  <p>
+    {language === 'de'
+      ? 'Güterbeförderung mit Kraftfahrzeugen oder Kraftfahrzeugen mit Anhängern, deren höchst zulässiges Gesamtgewicht im grenzüberschreitenden Güterverkehr insgesamt 2.500 kg bzw. im innerstaatlichen Güterverkehr 3.500 kg nicht übersteigt.'
+      : 'Transport de mărfuri cu autovehicule sau autovehicule cu remorci, a căror greutate totală maximă autorizată nu depășește 2.500 kg în transportul internațional, respectiv 3.500 kg în transportul național.'}
+  </p>
+</div>
 
-          <div>
-            <h2 className="text-xl font-semibold text-green-400 mb-2">
-              {language === 'de' ? 'Unternehmensgegenstand' : 'Obiectul de activitate'}
-            </h2>
-            <p>
-              {language === 'de'
-                ? 'Güterbeförderung mit Kraftfahrzeugen oder Kraftfahrzeugen mit Anhängern im Rahmen der eingetragenen Gewerbeberechtigung.'
-                : 'Transportul de mărfuri cu autovehicule sau cu autovehicule cu remorci, în limitele autorizației comerciale înregistrate.'}
-            </p>
-          </div>
 
           <div>
             <h2 className="text-xl font-semibold text-green-400 mb-2">
@@ -106,6 +116,21 @@ export default function ImpressumPage() {
             <p>Zaharia Cristian-Tom</p>
             <p>Dörferstraße 20, Tür 1, 6063 Rum, Österreich</p>
           </div>
+
+<div>
+  <h2 className="text-xl font-semibold text-green-400 mb-2">
+    {language === 'de'
+      ? 'Grundlegende Richtung der Website'
+      : 'Direcția fundamentală a site-ului'}
+  </h2>
+  <p>
+    {language === 'de'
+      ? 'Information über das Unternehmen TTOM Innsbruck und dessen Transportdienstleistungen sowie deren Bewerbung.'
+      : 'Informarea despre compania TTOM Innsbruck și serviciile sale de transport, precum și prezentarea și promovarea acestora.'}
+  </p>
+</div>
+
+
         </section>
 
         <p className="text-gray-400 text-sm mt-8">

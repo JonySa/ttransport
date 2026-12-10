@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import { useEffect, useState, type ReactNode } from 'react';
@@ -10,11 +11,8 @@ type ConsentGateProps = {
 };
 
 type ConsentChoice = {
-  necessary?: true;
   googleMaps?: boolean;
   herold?: boolean;
-  external?: boolean;
-  date?: string;
 };
 
 export default function ConsentGate({
@@ -35,16 +33,7 @@ export default function ConsentGate({
 
       try {
         const consent: ConsentChoice = JSON.parse(saved);
-
-        // Compatibilitate cu vechea alegere salvată
-        const hasOldConsent = consent.external === true;
-
-        setAllowed(
-          consent[category] === true ||
-          (hasOldConsent &&
-            consent.googleMaps === undefined &&
-            consent.herold === undefined)
-        );
+        setAllowed(consent[category] === true);
       } catch {
         setAllowed(false);
       }

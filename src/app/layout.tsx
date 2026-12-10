@@ -72,7 +72,7 @@ export default function RootLayout({
   
 return (
   <html lang="de">
-    <body className={`${geistSans.variable} ${geistMono.variable}`}>
+    <body className={`${geistSans.variable} ${geistMono.variable} ${manrope.variable}`}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
