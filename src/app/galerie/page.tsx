@@ -1,7 +1,9 @@
 
 'use client';
 
+import Image from 'next/image';
 import { useEffect, useState } from 'react';
+
 
 export default function GaleriePage() {
   const [language, setLanguage] = useState<'de' | 'ro'>('de');
@@ -104,20 +106,22 @@ export default function GaleriePage() {
     <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 bg-black/30">
 
       <div className="aspect-16/10 overflow-hidden">
-        <img
-          src="/galerie/IMG-20261207-WA0005.jpg"
-          alt="Montierter Kleiderschrank – TTOM Innsbruck"
-          onClick={() => setSelectedMedia({
-            src: '/galerie/IMG-20261207-WA0005.jpg',
-            type: 'image',
-            alt: 'Montierter Kleiderschrank – TTOM Innsbruck'
-          })}
-          className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
-        />
+       <Image
+  src="/galerie/IMG-20261207-WA0005.jpg"
+  alt="Montierter Kleiderschrank – TTOM Innsbruck"
+  width={1200}
+  height={750}
+  onClick={() => setSelectedMedia({
+    src: '/galerie/IMG-20261207-WA0005.jpg',
+    type: 'image',
+    alt: 'Montierter Kleiderschrank – TTOM Innsbruck'
+  })}
+  className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+/>
       </div>
 
       <div
-        className="aspect-16/10 overflow-hidden bg-black cursor-pointer"
+        className="relative aspect-16/10 overflow-hidden bg-black cursor-pointer"
         onClick={() => setSelectedMedia({
           src: '/galerie/ttom-moebel-demontage.mp4',
           type: 'video',
@@ -132,9 +136,9 @@ export default function GaleriePage() {
         >
           <source src="/galerie/ttom-moebel-demontage.mp4" type="video/mp4" />
         </video>
-        <p className="text-center text-xs text-green-400 py-1">
-          ▶ {language === 'de' ? 'Video ansehen' : 'Vezi videoclipul'}
-        </p>
+        <p className="absolute bottom-3 left-0 right-0 text-center text-sm text-green-400">
+  ▶ {language === 'de' ? 'Video ansehen' : 'Vizualizează videoclipul'}
+</p>
       </div>
 
     </div>
@@ -155,9 +159,11 @@ export default function GaleriePage() {
   <div className="group overflow-hidden rounded-2xl border border-green-500/20 bg-linear-to-br from-[#12352b] to-[#071b18] hover:border-green-500/60 transition-all duration-300">
 
     <div className="grid grid-cols-2 aspect-16/10 bg-black/30">
-      <img
+      <Image
         src="/galerie/IMG-20261207-WA0006.jpg"
         alt="Sorgfältig verpackte Möbel – TTOM Innsbruck"
+        width={1200}
+        height={750}
         onClick={() => setSelectedMedia({
           src: '/galerie/IMG-20261207-WA0006.jpg',
           type: 'image',
@@ -166,16 +172,18 @@ export default function GaleriePage() {
         className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
       />
 
-      <img
-        src="/galerie/IMG-20261207-WA0007.jpg"
-        alt="Verpackte Möbel für den Transport – TTOM Innsbruck"
-        onClick={() => setSelectedMedia({
-          src: '/galerie/IMG-20261207-WA0007.jpg',
-          type: 'image',
-          alt: 'Verpackte Möbel – TTOM Innsbruck'
-        })}
-        className="w-full h-full object-cover border-l border-green-500/20 cursor-pointer hover:scale-105 transition-transform duration-500"
-      />
+      <Image
+  src="/galerie/IMG-20261207-WA0007.jpg"
+  alt="Verpackte Möbel – TTOM Innsbruck"
+  width={1200}
+  height={750}
+  onClick={() => setSelectedMedia({
+    src: '/galerie/IMG-20261207-WA0007.jpg',
+    type: 'image',
+    alt: 'Verpackte Möbel – TTOM Innsbruck'
+  })}
+  className="w-full h-full object-cover border-l border-green-500/20 cursor-pointer hover:scale-105 transition-transform duration-500"
+/>
     </div>
 
     <div className="p-7 sm:p-9">
@@ -210,7 +218,7 @@ export default function GaleriePage() {
         <source src="/galerie/VID-20261205-WA0002.mp4" type="video/mp4" />
       </video>
       <p className="absolute bottom-3 left-0 right-0 text-center text-sm text-green-400">
-        ▶ {language === 'de' ? 'Video ansehen' : 'Vezi videoclipul'}
+        ▶ {language === 'de' ? 'Video ansehen' : 'Vizualizează videoclipul'}
       </p>
     </div>
 
@@ -230,27 +238,31 @@ export default function GaleriePage() {
   <div className="group overflow-hidden rounded-2xl border border-green-500/20 bg-linear-to-br from-[#12352b] to-[#071b18] hover:border-green-500/60 transition-all duration-300">
 
     <div className="grid grid-cols-2 aspect-16/10 bg-black/30">
-      <img
-        src="/galerie/ttom-transport-van-01.jpg"
-        alt="TTOM Innsbruck Transporter – Fahrzeug 1"
-        onClick={() => setSelectedMedia({
-          src: '/galerie/ttom-transport-van-01.jpg',
-          type: 'image',
-          alt: 'TTOM Innsbruck Transporter – Fahrzeug 1'
-        })}
-        className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
-      />
+      <Image
+  src="/galerie/ttom-transport-van-01.jpg"
+  alt="TTOM Innsbruck Transporter – Fahrzeug 1"
+  width={1200}
+  height={750}
+  onClick={() => setSelectedMedia({
+    src: '/galerie/ttom-transport-van-01.jpg',
+    type: 'image',
+    alt: 'TTOM Innsbruck Transporter – Fahrzeug 1'
+  })}
+  className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+/>
 
-      <img
-        src="/galerie/ttom-transport-van-02.jpg"
-        alt="TTOM Innsbruck Transporter – Fahrzeug 2"
-        onClick={() => setSelectedMedia({
-          src: '/galerie/ttom-transport-van-02.jpg',
-          type: 'image',
-          alt: 'TTOM Innsbruck Transporter – Fahrzeug 2'
-        })}
-        className="w-full h-full object-cover border-l border-green-500/20 cursor-pointer hover:scale-105 transition-transform duration-500"
-      />
+     <Image
+  src="/galerie/ttom-transport-van-02.jpg"
+  alt="TTOM Innsbruck Transporter – Fahrzeug 2"
+  width={1200}
+  height={750}
+  onClick={() => setSelectedMedia({
+    src: '/galerie/ttom-transport-van-02.jpg',
+    type: 'image',
+    alt: 'TTOM Innsbruck Transporter – Fahrzeug 2'
+  })}
+  className="w-full h-full object-cover border-l border-green-500/20 cursor-pointer hover:scale-105 transition-transform duration-500"
+/>
     </div>
 
     <div className="p-7 sm:p-9">
