@@ -690,6 +690,7 @@ export default function Home() {
   width={1672}
   height={941}
   priority
+  fetchPriority="high"
   sizes="(max-width: 1280px) 100vw, 1280px"
   className="block w-full h-auto"
 />
