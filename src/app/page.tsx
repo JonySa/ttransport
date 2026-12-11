@@ -719,7 +719,7 @@ export default function Home() {
 
         <a
           href="#services"
-          className="bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
+          className="bg-green-800 hover:bg-green-900 text-white font-bold text-xs sm:text-base py-2 sm:py-3 px-3 sm:px-6 rounded-lg shadow-lg transition"
         >
           ➜ {t.hero.services}
         </a>
@@ -997,7 +997,7 @@ export default function Home() {
 
     <a
       href="/galerie"
-      className="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-green-600 hover:bg-green-500 text-white font-semibold shadow-lg shadow-green-900/30 transition-all duration-300 hover:-translate-y-1"
+      className="inline-flex items-center gap-3 px-7 py-3 rounded-full bg-green-800 hover:bg-green-900 text-white font-semibold shadow-lg shadow-green-900/30 transition-all duration-300 hover:-translate-y-1"
     >
       {currentLang === 'de'
         ? 'Unsere Galerie entdecken'
@@ -1056,16 +1056,14 @@ export default function Home() {
                   ? '4 Rezensionen auf Google'
                   : '4 recenzii pe Google'}
               </p>
-              <p className="text-gray-500 text-xs mb-8">
-                {currentLang === 'de'
-                  ? 'Stand: 4. Dezember 2026'
-                  : 'Actualizat la 4 decembrie 2026'}
-              </p>
+              <p className="text-gray-300 text-xs mb-4">
+  Stand: 4. Dezember 2026
+</p>
               <a
                 href="https://www.google.com/maps/place/TTOM+Innsbruck+%7C+Umzugsunternehmen+%26+Transporte/@47.2686631,11.4111764,17z/data=!4m8!3m7!1s0x479d69005da55cf1:0x286aec45be586d7e!8m2!3d47.2686595!4d11.4137567!9m1!1b1!16s%2Fg%2F11_1qcqpbp?entry=ttu"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-3 w-full bg-green-600 hover:bg-green-700 text-white font-bold text-base px-5 py-4 rounded-xl shadow-lg transition-all duration-300 hover:scale-[1.02]"
+                className="inline-flex items-center justify-center gap-3 w-full bg-green-800 hover:bg-green-900 text-white font-bold text-base px-5 py-4 rounded-xl shadow-lg transition-all duration-300 hover:scale-[1.02]"
               >
                 {currentLang === 'de'
                   ? 'Alle Google-Bewertungen ansehen'
@@ -1120,7 +1118,7 @@ export default function Home() {
           </div>
 
           {/* MESAJ FINAL */}
-          <p className="text-center text-gray-500 text-sm mt-7">
+          <p className="text-center text-gray-300 text-sm mt-7">
             {currentLang === 'de'
               ? 'Vielen Dank für Ihr Vertrauen in TTOM Innsbruck!'
               : 'Vă mulțumim pentru încrederea acordată TTOM Innsbruck!'}
@@ -1174,7 +1172,7 @@ export default function Home() {
                           );
                           window.dispatchEvent(new Event('ttom-consent-updated'));
                         }}
-                        className="bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-3 rounded-xl"
+                        className="bg-green-800 hover:bg-green-900 text-white font-bold px-5 py-3 rounded-xl"
                       >
                         Google Maps laden
                       </button>
@@ -1235,7 +1233,7 @@ export default function Home() {
                   href="https://www.google.com/maps/place/TTOM+Innsbruck+%7C+Umzugsunternehmen+%26+Transporte/@47.2686595,11.4137567,17z/data=!4m14!1m7!3m6!1s0x479d69005da55cf1:0x286aec45be586d7e!2sTTOM+Innsbruck+%7C+Umzugsunternehmen+%26+Transporte!8m2!3d47.2686595!4d11.4137567!16s%2Fg%2F11_1qcqpbp!3m5!1s0x479d69005da55cf1:0x286aec45be586d7e!8m2!3d47.2686595!4d11.4137567!16s%2Fg%2F11_1qcqpbp?entry=ttu"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-auto w-full min-h-[58px] flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold text-base transition-colors duration-300 rounded-xl"
+                  className="mt-auto w-full min-h-[58px] flex items-center justify-center gap-2 bg-green-800 hover:bg-green-900 text-white font-bold text-base transition-colors duration-300 rounded-xl"
                 >
                   In Google Maps öffnen
                 </a>
