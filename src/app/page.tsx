@@ -3,6 +3,7 @@
 
 import { useEffect, useState, useRef } from 'react';
 import type { FormEvent } from 'react';
+import Image from 'next/image';
 import ConsentGate from "./components/ConsentGate";
 
 function HeroldReviews() {
@@ -683,11 +684,15 @@ export default function Home() {
 
   <div className="relative w-full max-w-7xl mx-auto">
 
-    <img
-      src="/TTOM Innsbruck Moving Transport Logo (1).png"
-      alt="TTOM Innsbruck – Umzüge und Transporte"
-      className="block w-full h-auto"
-    />
+    <Image
+  src="/TTOM Innsbruck Moving Transport Logo (1).png"
+  alt="TTOM Innsbruck – Umzüge und Transporte"
+  width={1672}
+  height={941}
+  priority
+  sizes="(max-width: 1280px) 100vw, 1280px"
+  className="block w-full h-auto"
+/>
 
     {/* TEXT ȘI BUTOANE PESTE POZĂ */}
     <div className="absolute bottom-[-125px] sm:bottom-[-55px] left-0 w-full px-3 pb-3 sm:px-6 sm:pb-6 pt-16 text-center bg-gradient-to-t from-black/95 via-black/70 to-transparent">
