@@ -21,16 +21,17 @@ const manrope = Manrope({
   variable: "--font-manrope",
   subsets: ["latin"],
 });
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://ttransport.at"),
 
- title: {
-  default: "TTOM Innsbruck | Umzug, Möbeltransport & Entrümpelung",
-  template: "%s | TTOM Innsbruck",
-},
+  title: {
+    default: "TTOM Innsbruck | Umzug, Möbeltransport & Entrümpelung",
+    template: "%s | TTOM Innsbruck",
+  },
 
-description:
-  "TTOM Innsbruck – Ihr zuverlässiges Umzugsunternehmen für Privatumzüge, Möbeltransporte, Entrümpelungen und Transporte in Innsbruck, Tirol und ganz Österreich.",
+  description:
+    "TTOM Innsbruck – Ihr zuverlässiges Umzugsunternehmen für Privatumzüge, Möbeltransporte, Entrümpelungen und Transporte in Innsbruck, Tirol und ganz Österreich.",
 
   alternates: {
     canonical: "https://ttransport.at/",
@@ -48,11 +49,21 @@ description:
   openGraph: {
     title: "TTOM Innsbruck | Umzüge, Spedition & Entrümpelungen",
     description:
-      "Umzüge, Möbeltransporte, Spedition und professionelle Entrümpelungen in Innsbruck und Tirol.",
+      "Professionelle Umzüge, Möbeltransporte, Spedition und Entrümpelungen in Innsbruck, Tirol und ganz Österreich.",
     url: "https://ttransport.at/",
     siteName: "TTOM Innsbruck",
     locale: "de_AT",
     type: "website",
+    images: [
+  {
+    url: "/TTOM%20Innsbruck%20Moving%20Transport%20Logo%20(1).png",
+    width: 1672,
+    height: 941,
+    type: "image/png",
+    alt: "TTOM Innsbruck – Umzüge und Transporte",
+  },
+],
+    
   },
 
   twitter: {
@@ -60,8 +71,12 @@ description:
     title: "TTOM Innsbruck | Umzüge & Transporte",
     description:
       "Ihr Partner für Umzüge, Spedition und Entrümpelungen in Innsbruck und Tirol.",
+    images: [
+  "/TTOM%20Innsbruck%20Moving%20Transport%20Logo%20(1).png",
+],
   },
 };
+
 
 export default function RootLayout({
   children,
