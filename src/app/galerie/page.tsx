@@ -158,33 +158,61 @@ export default function GaleriePage() {
   {/* MÖBELTRANSPORTE */}
   <div className="group overflow-hidden rounded-2xl border border-green-500/20 bg-linear-to-br from-[#12352b] to-[#071b18] hover:border-green-500/60 transition-all duration-300">
 
-    <div className="grid grid-cols-2 aspect-16/10 bg-black/30">
-      <Image
-        src="/galerie/IMG-20261207-WA0006.jpg"
-        alt="Sorgfältig verpackte Möbel – TTOM Innsbruck"
-        width={1200}
-        height={750}
-        onClick={() => setSelectedMedia({
-          src: '/galerie/IMG-20261207-WA0006.jpg',
-          type: 'image',
-          alt: 'Sorgfältig verpackte Möbel – TTOM Innsbruck'
-        })}
-        className="w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
-      />
+    <div className="grid grid-cols-2 gap-1 bg-black/30">
 
-      <Image
-  src="/galerie/IMG-20261207-WA0007.jpg"
-  alt="Verpackte Möbel – TTOM Innsbruck"
-  width={1200}
-  height={750}
-  onClick={() => setSelectedMedia({
-    src: '/galerie/IMG-20261207-WA0007.jpg',
-    type: 'image',
-    alt: 'Verpackte Möbel – TTOM Innsbruck'
-  })}
-  className="w-full h-full object-cover border-l border-green-500/20 cursor-pointer hover:scale-105 transition-transform duration-500"
-/>
-    </div>
+  <Image
+    src="/galerie/IMG-20261207-WA0006.jpg"
+    alt="Sorgfältig verpackte Möbel – TTOM Innsbruck"
+    width={1200}
+    height={750}
+    onClick={() => setSelectedMedia({
+      src: '/galerie/IMG-20261207-WA0006.jpg',
+      type: 'image',
+      alt: 'Sorgfältig verpackte Möbel – TTOM Innsbruck'
+    })}
+    className="w-full aspect-16/10 object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+  />
+
+  <Image
+    src="/galerie/IMG-20261207-WA0007.jpg"
+    alt="Verpackte Möbel – TTOM Innsbruck"
+    width={1200}
+    height={750}
+    onClick={() => setSelectedMedia({
+      src: '/galerie/IMG-20261207-WA0007.jpg',
+      type: 'image',
+      alt: 'Verpackte Möbel – TTOM Innsbruck'
+    })}
+    className="w-full aspect-16/10 object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+  />
+
+  <Image
+    src="/galerie/IMG-20261214-WA0000.jpg"
+    alt="Sorgfältig beladener Transporter – TTOM Innsbruck"
+    width={1200}
+    height={750}
+    onClick={() => setSelectedMedia({
+      src: '/galerie/IMG-20261214-WA0000.jpg',
+      type: 'image',
+      alt: 'Sorgfältig beladener Transporter – TTOM Innsbruck'
+    })}
+    className="w-full aspect-16/10 object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+  />
+
+  <Image
+    src="/galerie/IMG-20261214-WA0001.jpg"
+    alt="Umzugskartons im Treppenhaus – TTOM Innsbruck"
+    width={1200}
+    height={750}
+    onClick={() => setSelectedMedia({
+      src: '/galerie/IMG-20261214-WA0001.jpg',
+      type: 'image',
+      alt: 'Umzugskartons im Treppenhaus – TTOM Innsbruck'
+    })}
+    className="w-full aspect-16/10 object-cover cursor-pointer hover:scale-105 transition-transform duration-500"
+  />
+
+</div>
 
     <div className="p-7 sm:p-9">
       <h3 className="text-xl sm:text-2xl font-bold mb-3">
