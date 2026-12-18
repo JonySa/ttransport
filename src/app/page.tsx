@@ -695,8 +695,9 @@ export default function Home() {
   className="block w-full h-auto"
 />
 
-    {/* TEXT ȘI BUTOANE PESTE POZĂ */}
-    <div className="absolute bottom-[-125px] sm:bottom-[-55px] left-0 w-full px-3 pb-3 sm:px-6 sm:pb-6 pt-16 text-center bg-gradient-to-t from-black/95 via-black/70 to-transparent">
+    
+   {/* TEXT ȘI BUTOANE SUB POZĂ */}
+<div className="relative w-full px-3 py-6 sm:px-6 sm:py-8 text-center bg-black">
 <h1 className="text-xl sm:text-2xl md:text-4xl font-extrabold leading-tight text-white mb-3 max-w-5xl mx-auto drop-shadow-lg">
   {t.hero.title}
 </h1>
@@ -736,7 +737,7 @@ export default function Home() {
 
 
     
-<section id="about" className="max-w-6xl mx-auto pt-40 sm:pt-24 pb-12 px-4">
+<section id="about" className="max-w-6xl mx-auto pt-12 sm:pt-16 pb-12 px-4">
 
   <div className="flex flex-col items-center text-center mb-8">
 
