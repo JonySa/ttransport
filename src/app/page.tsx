@@ -362,17 +362,17 @@ const serviceCards = [
   {
     key: 'clearing',
     image: '/debarasari-beci.jpg',
-    alt: 'Kellerentrümpelung und Haushaltsräumung in Innsbruck und Umgebung',
+    alt: 'Professionelle Kellerentrümpelung und Haushaltsräumung in Innsbruck und Tirol',
   },
   {
     key: 'heavy',
     image: '/mobilier-greu.jpg',
-    alt: 'Transport schwerer Möbel und sperriger Gegenstände in Tirol',
+    alt: 'Transport schwerer Möbel und sperriger Gegenstände in Innsbruck und Tirol',
   },
   {
     key: 'appliances',
     image: '/masina de spalat.png',
-    alt: 'Gebrauchte Waschmaschinen und Elektrogeräte mit Lieferung nach Vereinbarung',
+    alt: 'Gebrauchte Waschmaschinen und Elektrogeräte mit Lieferung in Innsbruck nach Vereinbarung',
   },
 ];
 
@@ -852,12 +852,14 @@ export default function Home() {
                     key={card.key}
                     className="group flex-shrink-0 w-full md:w-[calc(50%-12px)] xl:w-[calc(33.333%-16px)] snap-start bg-linear-to-br from-[#12352b] to-[#071b18] rounded-2xl overflow-hidden border border-green-500/20 hover:border-green-500/60 shadow-xl transition-all duration-300 flex flex-col"
                   >
-                    <div className="relative overflow-hidden">
-                      <img
-                        src={card.image}
-                        alt={card.alt}
-                        className="w-full h-[130px] sm:h-[250px] object-cover group-hover:scale-105 transition-transform duration-700"
-                      />
+                    <div className="relative overflow-hidden h-[130px] sm:h-[250px]">
+                     <Image
+  src={card.image}
+  alt={card.alt}
+  fill
+  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+  className="object-cover group-hover:scale-105 transition-transform duration-700"
+/>
 
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                     </div>
