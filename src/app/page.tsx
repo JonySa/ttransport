@@ -697,7 +697,7 @@ export default function Home() {
 
     
    {/* TEXT ȘI BUTOANE SUB POZĂ */}
-<div className="relative w-full px-3 py-6 sm:px-6 sm:py-8 text-center bg-black">
+<div className="relative z-10 -mt-8 sm:-mt-24 w-full px-3 pt-3 pb-6 sm:px-6 sm:pt-0 sm:pb-8 text-center bg-black">
 <h1 className="text-xl sm:text-2xl md:text-4xl font-extrabold leading-tight text-white mb-3 max-w-5xl mx-auto drop-shadow-lg">
   {t.hero.title}
 </h1>
@@ -736,10 +736,9 @@ export default function Home() {
 
 
 
-    
-<section id="about" className="max-w-6xl mx-auto pt-12 sm:pt-16 pb-12 px-4">
+ <section id="about" className="max-w-6xl mx-auto pt-8 sm:pt-6 pb-12 px-4">
 
-  <div className="flex flex-col items-center text-center mb-8">
+  <section className="flex flex-col items-center text-center mb-8">
 
     {/* IDENTITATE TTOM */}
     <p className="text-green-400 uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold mb-4">
@@ -774,7 +773,7 @@ export default function Home() {
 
     </div>
 
-  </div>
+  </section>
 
   {/* DESCRIERE */}
   <p className="text-sm sm:text-xl md:text-2xl font-semibold leading-relaxed text-center text-white">
