@@ -697,7 +697,9 @@ export default function Home() {
 
     {/* TEXT ȘI BUTOANE PESTE POZĂ */}
     <div className="absolute bottom-[-125px] sm:bottom-[-55px] left-0 w-full px-3 pb-3 sm:px-6 sm:pb-6 pt-16 text-center bg-gradient-to-t from-black/95 via-black/70 to-transparent">
-
+<h1 className="text-xl sm:text-2xl md:text-4xl font-extrabold leading-tight text-white mb-3 max-w-5xl mx-auto drop-shadow-lg">
+  {t.hero.title}
+</h1>
       <p
         className="text-[11px] sm:text-base md:text-lg font-bold leading-relaxed mb-3 sm:mb-5 max-w-6xl mx-auto"
         style={{

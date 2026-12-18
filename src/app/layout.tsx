@@ -92,42 +92,66 @@ return (
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            name: "TTOM Innsbruck",
-            legalName: "Zaharia Cristian-Tom",
-            url: "https://ttransport.at",
-            telephone: "+43 660 5056709",
-            email: "ttransport.austria@gmail.com",
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Dörferstraße 20, Tür 1",
-              postalCode: "6063",
-              addressLocality: "Rum",
-              addressCountry: "AT",
-            },
-            areaServed: [
-              {
-                "@type": "City",
-                name: "Innsbruck",
-              },
-              {
-                "@type": "AdministrativeArea",
-                name: "Tirol",
-              },
-              {
-                "@type": "Country",
-                name: "Austria",
-              },
-            ],
-            knowsAbout: [
-              "Umzüge",
-              "Möbeltransporte",
-              "Gütertransporte",
-              "Entrümpelungen",
-              "Transport gebrauchter Haushaltsgeräte",
-            ],
-          }),
+  "@context": "https://schema.org",
+  "@type": "Organization",
+
+  "@id": "https://ttransport.at/#organization",
+  name: "TTOM Innsbruck",
+  legalName: "Zaharia Cristian-Tom",
+  url: "https://ttransport.at",
+
+  description:
+    "TTOM Innsbruck – Ihr zuverlässiger Partner für Umzüge, Möbeltransporte, Spedition, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und ganz Österreich.",
+
+  logo: "https://ttransport.at/TTOM%20Innsbruck%20Moving%20Transport%20Logo%20(1).png",
+  image: "https://ttransport.at/TTOM%20Innsbruck%20Moving%20Transport%20Logo%20(1).png",
+
+  telephone: "+43 660 5056709",
+  email: "ttransport.austria@gmail.com",
+
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Dörferstraße 20, Tür 1",
+    postalCode: "6063",
+    addressLocality: "Rum",
+    addressCountry: "AT",
+  },
+
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+43 660 5056709",
+    email: "ttransport.austria@gmail.com",
+    contactType: "customer service",
+    availableLanguage: ["German", "Romanian"],
+  },
+
+  areaServed: [
+    {
+      "@type": "City",
+      name: "Innsbruck",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Tirol",
+    },
+    {
+      "@type": "Country",
+      name: "Austria",
+    },
+  ],
+
+  knowsAbout: [
+    "Umzüge",
+    "Privatumzüge",
+    "Möbeltransporte",
+    "Spedition",
+    "Gütertransporte",
+    "Entrümpelungen",
+    "Kellerentrümpelungen",
+    "Wohnungsräumungen",
+    "Transport gebrauchter Haushaltsgeräte",
+  ],
+}),
         }}
       />
 
