@@ -113,8 +113,8 @@ const translations = {
       call: 'Jetzt anrufen',
       services: 'Unsere Dienstleistungen',
     },
-    about: {
-      title: 'Über TTOM Innsbruck',
+   about: {
+  title: 'Über TTOM Innsbruck – Ihr Umzugspartner',
       text:
         'Wir sind ein zuverlässiges und pünktliches Team in Innsbruck. Unsere Leistungen umfassen Umzüge, Spedition, Güter- und Möbeltransporte sowie den sicheren Transport schwerer und sperriger Gegenstände. Außerdem übernehmen wir Entrümpelungen von Kellern, Untergeschossen, Dachböden und Wohnungen. Auf Wunsch bieten wir auch geprüfte gebrauchte Elektrogeräte an. Kontaktieren Sie uns für ein unverbindliches Angebot.',
     },
@@ -163,7 +163,7 @@ const translations = {
 
 
       ],
-      why: 'Warum TTOM wählen?',
+      why: 'Warum TTOM Innsbruck wählen?',
       whyItems: [
         'Faire und transparente Preise',
         'Zuverlässigkeit und Pünktlichkeit',
@@ -236,12 +236,12 @@ const translations = {
       services: 'Serviciile noastre',
     },
     about: {
-      title: 'Despre TTOM Innsbruck',
+      title: 'Despre TTOM Innsbruck – Partenerul tău pentru mutări',
       text:
         'Suntem o echipă serioasă și punctuală din Innsbruck. Oferim servicii de mutări, expediții, transport de marfă și mobilier, precum și transportul obiectelor grele și voluminoase. Ne ocupăm și de debarasarea pivnițelor, subsolurilor, podurilor și locuințelor. De asemenea, oferim electrocasnice second-hand verificate, la cerere. Contactează-ne pentru o ofertă fără obligații.',
     },
     services: {
-      title: 'Soluții de transport și servicii',
+      title: 'Mutări, transport și debarasări în Innsbruck',
       moving: 'Mutări și transport mobilier',
       movingItems: [
         'Mutări de apartamente și case',
@@ -282,7 +282,7 @@ const translations = {
         'Alte aparate electrocasnice',
         'Livrare la cerere',
       ],
-      why: 'De ce să alegi TTOM?',
+      why: 'De ce să alegi TTOM Innsbruck?',
       whyItems: [
         'Prețuri corecte și transparente',
         'Seriozitate și punctualitate',
