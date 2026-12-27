@@ -70,7 +70,7 @@ description:
     card: "summary_large_image",
   title: "TTOM Innsbruck | Umzüge & Transporte",
 description:
-  "Ihr zuverlässiger Partner für Umzüge, Möbeltransporte und Entrümpelungen in Innsbruck und Tirol.",
+  "Professionelle Umzüge, Möbeltransporte, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
     images: [
   "/TTOM%20Innsbruck%20Moving%20Transport%20Logo%20(1).png",
 ],
@@ -93,7 +93,7 @@ return (
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "MovingCompany",
 
   "@id": "https://ttransport.at/#organization",
   name: "TTOM Innsbruck",

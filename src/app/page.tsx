@@ -107,42 +107,42 @@ const translations = {
       contact: 'Kontakt',
     },
     hero: {
-      title: 'TTOM Innsbruck – Umzüge, Spedition & Entrümpelungen',
+      title: 'TTOM Innsbruck – Umzüge, Entrümpelungen & Transporte in ganz Österreich',
       subtitle:
-        'Zuverlässige Umzüge, Möbeltransporte, Gütertransporte und professionelle Entrümpelungen. Wir sind in Innsbruck, Tirol und nach Vereinbarung in ganz Österreich für Sie da.',
+        'Professionelle Privatumzüge, Firmenumzüge, Möbeltransporte, Gütertransporte und Entrümpelungen. In Innsbruck, Tirol und auf Anfrage in ganz Österreich.',
       call: 'Jetzt anrufen',
       services: 'Unsere Dienstleistungen',
     },
    about: {
   title: 'Über TTOM Innsbruck – Ihr Umzugspartner',
       text:
-        'Wir sind ein zuverlässiges und pünktliches Team in Innsbruck. Unsere Leistungen umfassen Umzüge, Spedition, Güter- und Möbeltransporte sowie den sicheren Transport schwerer und sperriger Gegenstände. Außerdem übernehmen wir Entrümpelungen von Kellern, Untergeschossen, Dachböden und Wohnungen. Kontaktieren Sie uns für ein unverbindliches Angebot.',
+          'TTOM Innsbruck ist Ihr zuverlässiges Umzugsunternehmen in Innsbruck und Tirol. Wir bieten professionelle Privatumzüge, Wohnungsumzüge und Firmenumzüge sowie Möbeltransporte und Gütertransporte. Auch den sicheren Transport schwerer und sperriger Gegenstände übernehmen wir sorgfältig und termingerecht. Zusätzlich bieten wir Entrümpelungen von Kellern, Dachböden, Wohnungen und Häusern an. Kontaktieren Sie uns für ein unverbindliches Angebot.',
     },
 
     services: {
-      title: 'Umzüge, Transporte & Entrümpelungen in Innsbruck',
+      title: 'Umzüge, Transporte & Entrümpelungen in ganz Österreich',
       moving: 'Umzugsunternehmen & Möbeltransporte',
       movingItems: [
-        'Privatumzüge und Wohnungsumzüge in Innsbruck und Tirol',
+        'Professionelle Privatumzüge, Wohnungsumzüge und Firmenumzüge in Innsbruck, Tirol und österreichweit auf Anfrage',
         'Hausumzüge und Möbeltransporte',
         'Transport von Elektrogeräten und Haushaltsgeräten',
         'Haushaltstransporte und Möbeltransporte',
         'Möbelabholung und Möbellieferung',
       ],
-      freight: 'Gütertransporte & Transportservice',
+     freight: 'Gütertransport, Möbeltransport & Kleintransporte',
       freightItems: [
-        'Gütertransporte in Innsbruck und ganz Tirol',
+        'Gütertransporte und Kleintransporte in Innsbruck, Tirol und österreichweit auf Anfrage',
         'Waren- und Stückguttransporte',
         'Transport von Haushaltsgegenständen',
         'Abholung und Zustellung von Waren',
         'Österreichweite Transporte nach Vereinbarung',
       ],
-      clearing: 'Entrümpelung & Haushaltsauflösung',
+      clearing: 'Entrümpelung, Wohnungsräumung & Haushaltsauflösung',
       clearingItems: [
-        'Kellerentrümpelung in Innsbruck und Umgebung',
+        'Professionelle Kellerentrümpelung in Innsbruck, Tirol und österreichweit auf Anfrage',
         'Räumung von Untergeschossen',
         'Dachbodenentrümpelung und Dachbodenräumung',
-        'Wohnungsräumungen und Haushaltsauflösungen',
+        'Wohnungsräumungen und Haushaltsauflösungen in Innsbruck, Tirol und österreichweit auf Anfrage',
         'Abtransport nicht mehr benötigter Gegenstände',
       ],
       heavy: 'Schwere Möbel & sperrige Gegenstände',
@@ -150,10 +150,10 @@ const translations = {
         'Transport von Kühlschränken',
         'Transport von Waschmaschinen',
         'Transport von Sofas und Schränken',
-        'Transport schwerer Möbel',
+        'Professioneller Möbeltransport für schwere und sperrige Möbelstücke in ganz Österreich auf Anfrage',
         'Transport sperriger Haushaltsgeräte',
       ],
-   
+
 
       why: 'Warum TTOM Innsbruck wählen?',
       whyItems: [
@@ -182,7 +182,7 @@ const translations = {
         'Spedition & Gütertransporte',
         'Entrümpelungen & Räumungen',
         'Schwertransporte',
-        
+
       ],
       pickup: 'Abholort',
       destination: 'Zielort',
@@ -221,9 +221,10 @@ const translations = {
       contact: 'Contact',
     },
     hero: {
-      title: 'TTOM Innsbruck – Mutări, Transport și Debarasări',
-      subtitle:
-        'Mutări, transport de mobilă și marfă, servicii de expediție și debarasări profesionale. Suntem disponibili în Innsbruck, Tirol și, la cerere, în toată Austria.',
+      title: 'TTOM Innsbruck – Mutări, Debarasări și Transporturi în toată Austria',
+
+     subtitle:
+  'Mutări de locuințe și sedii, transport de mobilă și marfă, precum și servicii profesionale de debarasare. În Innsbruck, Tirol și, la cerere, în toată Austria.',
       call: 'Sună acum',
       services: 'Serviciile noastre',
     },
@@ -266,7 +267,7 @@ const translations = {
         'Mobilier greu',
         'Electrocasnice voluminoase',
       ],
-      
+
       why: 'De ce să alegi TTOM Innsbruck?',
       whyItems: [
         'Prețuri corecte și transparente',
@@ -294,7 +295,7 @@ const translations = {
         'Expediții și transport marfă',
         'Debarasări și evacuări',
         'Transport obiecte grele',
-        
+
       ],
       pickup: 'Locul de preluare',
       destination: 'Destinația',
@@ -354,7 +355,7 @@ const serviceCards = [
     image: '/mobilier-greu.jpg',
     alt: 'Transport schwerer Möbel und sperriger Gegenstände in Innsbruck und Tirol',
   },
-  
+
 ];
 
 
@@ -537,7 +538,7 @@ export default function Home() {
 
         <div className="relative w-full px-4 sm:px-6">
 
-          
+
 <div className="min-h-[64px] flex items-center justify-between gap-3">
 
   {/* LOGO TTOM */}
@@ -659,7 +660,7 @@ export default function Home() {
       <div className="ttom-page-background">
 
 
-     
+
 {/* POZA PRINCIPALĂ */}
 <section id="home" className="text-white overflow-visible">
 
@@ -676,7 +677,7 @@ export default function Home() {
   className="block w-full h-auto"
 />
 
-    
+
    {/* TEXT ȘI BUTOANE SUB POZĂ */}
 <div className="relative z-10 -mt-8 sm:-mt-24 w-full px-3 pt-3 pb-6 sm:px-6 sm:pt-0 sm:pb-8 text-center bg-black">
 <h1 className="text-xl sm:text-2xl md:text-4xl font-extrabold leading-tight text-white mb-3 max-w-5xl mx-auto drop-shadow-lg">
@@ -1487,7 +1488,7 @@ export default function Home() {
               © {new Date().getFullYear()} TTOM Innsbruck – {t.rights}
             </p>
 
-           
+
 <p className="font-medium">
   Made with ❤️ by{" "}
   <a

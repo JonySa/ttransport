@@ -1,19 +1,18 @@
 
 import type { Metadata } from "next";
-
 export const metadata: Metadata = {
-  title: "Galerie",
+  title: "Umzüge & Möbeltransporte – Galerie",
   description:
-    "Entdecken Sie Bilder und Videos unserer Umzüge, Möbeltransporte und Transportdienstleistungen von TTOM Innsbruck.",
+    "Sehen Sie echte Bilder und Videos unserer Umzüge, Möbeltransporte, Gütertransporte und Entrümpelungen. Einblicke in die Arbeit von TTOM Innsbruck in Tirol und österreichweit auf Anfrage.",
 
   alternates: {
     canonical: "https://ttransport.at/galerie",
   },
 
   openGraph: {
-    title: "Galerie | TTOM Innsbruck",
+    title: "Umzüge & Möbeltransporte – Galerie | TTOM Innsbruck",
     description:
-      "Einblicke in unsere Umzüge, Möbeltransporte und Transportdienstleistungen in Innsbruck und Tirol.",
+      "Bilder und Videos unserer Umzüge, Möbeltransporte, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
     url: "https://ttransport.at/galerie",
   },
 };
