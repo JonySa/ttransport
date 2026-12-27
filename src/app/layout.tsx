@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     template: "%s | TTOM Innsbruck",
   },
 
- description:
-  "TTOM Innsbruck – Ihr zuverlässiger Partner für Umzüge, Möbeltransporte, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und ganz Österreich.",
+description:
+  "TTOM Innsbruck – Ihr zuverlässiger Partner für Privatumzüge, Firmenumzüge, Möbeltransporte, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
 
   alternates: {
     canonical: "https://ttransport.at/",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
    title: "TTOM Innsbruck | Umzüge, Transporte & Entrümpelungen",
 description:
-  "Professionelle Umzüge, Möbeltransporte, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und ganz Österreich.",
+  "Professionelle Privatumzüge, Firmenumzüge, Möbeltransporte, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
     url: "https://ttransport.at/",
     siteName: "TTOM Innsbruck",
     locale: "de_AT",
@@ -101,7 +101,7 @@ return (
   url: "https://ttransport.at",
 
   description:
-    "TTOM Innsbruck – Ihr zuverlässiger Partner für Umzüge, Möbeltransporte, Spedition, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und ganz Österreich.",
+    "TTOM Innsbruck – Ihr zuverlässiger Partner für Privatumzüge, Firmenumzüge, Möbeltransporte, Spedition, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
 
   logo: "https://ttransport.at/TTOM%20Innsbruck%20Moving%20Transport%20Logo%20(1).png",
   image: "https://ttransport.at/TTOM%20Innsbruck%20Moving%20Transport%20Logo%20(1).png",
