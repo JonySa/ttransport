@@ -116,7 +116,7 @@ const translations = {
    about: {
   title: 'Über TTOM Innsbruck – Ihr Umzugspartner',
       text:
-        'Wir sind ein zuverlässiges und pünktliches Team in Innsbruck. Unsere Leistungen umfassen Umzüge, Spedition, Güter- und Möbeltransporte sowie den sicheren Transport schwerer und sperriger Gegenstände. Außerdem übernehmen wir Entrümpelungen von Kellern, Untergeschossen, Dachböden und Wohnungen. Auf Wunsch bieten wir auch geprüfte gebrauchte Elektrogeräte an. Kontaktieren Sie uns für ein unverbindliches Angebot.',
+        'Wir sind ein zuverlässiges und pünktliches Team in Innsbruck. Unsere Leistungen umfassen Umzüge, Spedition, Güter- und Möbeltransporte sowie den sicheren Transport schwerer und sperriger Gegenstände. Außerdem übernehmen wir Entrümpelungen von Kellern, Untergeschossen, Dachböden und Wohnungen. Kontaktieren Sie uns für ein unverbindliches Angebot.',
     },
 
     services: {
@@ -153,16 +153,8 @@ const translations = {
         'Transport schwerer Möbel',
         'Transport sperriger Haushaltsgeräte',
       ],
-      appliances: 'Gebrauchte Elektro- und Haushaltsgeräte',
-      applianceItems: [
-        'Geprüfte gebrauchte Kühlschränke',
-        'Gebrauchte Waschmaschinen',
-        'Gebrauchte Herde und Öfen',
-        'Weitere gebrauchte Haushaltsgeräte',
-        'Lieferung nach Vereinbarung',
+   
 
-
-      ],
       why: 'Warum TTOM Innsbruck wählen?',
       whyItems: [
         'Faire und transparente Preise',
@@ -190,7 +182,7 @@ const translations = {
         'Spedition & Gütertransporte',
         'Entrümpelungen & Räumungen',
         'Schwertransporte',
-        'Gebrauchte Elektrogeräte',
+        
       ],
       pickup: 'Abholort',
       destination: 'Zielort',
@@ -238,7 +230,7 @@ const translations = {
     about: {
       title: 'Despre TTOM Innsbruck – Partenerul tău pentru mutări',
       text:
-        'Suntem o echipă serioasă și punctuală din Innsbruck. Oferim servicii de mutări, expediții, transport de marfă și mobilier, precum și transportul obiectelor grele și voluminoase. Ne ocupăm și de debarasarea pivnițelor, subsolurilor, podurilor și locuințelor. De asemenea, oferim electrocasnice second-hand verificate, la cerere. Contactează-ne pentru o ofertă fără obligații.',
+        'Suntem o echipă serioasă și punctuală din Innsbruck. Oferim servicii de mutări, expediții, transport de marfă și mobilier, precum și transportul obiectelor grele și voluminoase. Ne ocupăm și de debarasarea pivnițelor, subsolurilor, podurilor și locuințelor. Contactează-ne pentru o ofertă fără obligații.',
     },
     services: {
       title: 'Mutări, transport și debarasări în Innsbruck',
@@ -274,14 +266,7 @@ const translations = {
         'Mobilier greu',
         'Electrocasnice voluminoase',
       ],
-      appliances: 'Electrocasnice second-hand',
-      applianceItems: [
-        'Frigidere verificate',
-        'Mașini de spălat',
-        'Aragazuri și cuptoare',
-        'Alte aparate electrocasnice',
-        'Livrare la cerere',
-      ],
+      
       why: 'De ce să alegi TTOM Innsbruck?',
       whyItems: [
         'Prețuri corecte și transparente',
@@ -309,7 +294,7 @@ const translations = {
         'Expediții și transport marfă',
         'Debarasări și evacuări',
         'Transport obiecte grele',
-        'Electrocasnice second-hand',
+        
       ],
       pickup: 'Locul de preluare',
       destination: 'Destinația',
@@ -369,11 +354,7 @@ const serviceCards = [
     image: '/mobilier-greu.jpg',
     alt: 'Transport schwerer Möbel und sperriger Gegenstände in Innsbruck und Tirol',
   },
-  {
-    key: 'appliances',
-    image: '/masina de spalat.png',
-    alt: 'Gebrauchte Waschmaschinen und Elektrogeräte mit Lieferung in Innsbruck nach Vereinbarung',
-  },
+  
 ];
 
 
@@ -838,11 +819,7 @@ export default function Home() {
               {serviceCards.map((card) => {
                 const title = t.services[card.key as keyof typeof t.services] as string;
 
-                const itemsKey =
-                  card.key === 'appliances'
-                    ? 'applianceItems'
-                    : `${card.key}Items`;
-
+               const itemsKey = `${card.key}Items`;
                 const items = t.services[
                   itemsKey as keyof typeof t.services
                 ] as string[];
