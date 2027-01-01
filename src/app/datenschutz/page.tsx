@@ -340,7 +340,7 @@ export default function Datenschutz() {
       ? 'Weitere Informationen finden Sie in der'
       : 'Puteți găsi informații suplimentare în'}
     <a
-      href="https://vercel.com/legal/privacy-policy"
+      href="https://vercel.com/legal/privacy-notice"
       target="_blank"
       rel="noopener noreferrer"
       className="text-green-400 hover:underline ml-1"
