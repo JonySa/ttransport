@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
 
 description:
-  "TTOM Innsbruck – Ihr zuverlässiger Partner für Privatumzüge, Firmenumzüge, Möbeltransporte, Gütertransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
+  "TTOM Innsbruck: Professionelle Umzüge, Möbeltransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
 
   alternates: {
     canonical: "https://ttransport.at/",
