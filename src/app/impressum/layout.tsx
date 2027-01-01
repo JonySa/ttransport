@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Impressum",
-  description:
-    "Impressum und Unternehmensinformationen von TTOM Innsbruck, Ihrem Transportdienstleister in Tirol.",
+   description:
+    "Impressum von TTOM Innsbruck: Unternehmensangaben, Kontaktdaten und rechtliche Informationen zu unserem Umzugs- und Transportunternehmen in Tirol.",
 
  alternates: {
   canonical: "https://ttransport.at/impressum",
