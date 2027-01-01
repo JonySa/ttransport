@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Umzüge & Möbeltransporte – Galerie",
   description:
-    "Sehen Sie echte Bilder und Videos unserer Umzüge, Möbeltransporte, Gütertransporte und Entrümpelungen. Einblicke in die Arbeit von TTOM Innsbruck in Tirol und österreichweit auf Anfrage.",
+  "Entdecken Sie Bilder und Videos unserer Umzüge, Möbeltransporte und Entrümpelungen in Innsbruck, Tirol und österreichweit auf Anfrage.",
 
   alternates: {
     canonical: "https://ttransport.at/galerie",
